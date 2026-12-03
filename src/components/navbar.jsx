@@ -1,50 +1,47 @@
 
-import { useState } from "react";
+import { NavLink, Link, useLocation } from "react-router-dom";
 import "./navbar.css";
 
 const links = [
-  { label: "Expériences", href: "#experiences" },
-  { label: "Freelance", href: "#freelance" },
+  { label: "Expériences", href: "/experiences" },
+  { label: "Freelance", href: "/freelance" },
 ];
 
 function Navbar() {
-  const [activeLink, setActiveLink] = useState("#experiences");
+  const location = useLocation();
+
+  const activeIndex = links.findIndex(
+    (link) => link.href === location.pathname
+  );
 
   return (
     <header className="navbar-wrapper">
       <nav className="navbar">
-
-       <a href="#accueil" className="navbar-logo">
-  <span className="logo-name">AT.</span>
-</a>
+        <Link to="/" className="navbar-logo">
+          <span className="logo-name">AT.</span>
+        </Link>
 
         <div className="navbar-center">
           <div className="navbar-links">
-
             <span
               className="nav-indicator"
               style={{
-                transform: `translateX(${
-                  links.findIndex(
-                    (link) => link.href === activeLink
-                  ) * 130
-                }px)`,
+                transform: `translateX(${activeIndex * 130}px)`,
+                opacity: activeIndex === -1 ? 0 : 1,
               }}
             />
 
             {links.map((link) => (
-              <a
+              <NavLink
                 key={link.href}
-                href={link.href}
-                className={`navbar-link ${
-                  activeLink === link.href ? "active" : ""
-                }`}
-                onClick={() => setActiveLink(link.href)}
+                to={link.href}
+                className={({ isActive }) =>
+                  `navbar-link ${isActive ? "active" : ""}`
+                }
               >
                 {link.label}
-              </a>
+              </NavLink>
             ))}
-
           </div>
         </div>
 
@@ -52,7 +49,6 @@ function Navbar() {
           <span>Contactez-moi ! </span>
           <span>↗</span>
         </a>
-
       </nav>
     </header>
   );
