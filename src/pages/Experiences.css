@@ -410,3 +410,29 @@
     animation: none;
   }
 }
+
+/* Liens vers les pages de réalisations */
+.career-project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  padding-bottom: 5px;
+
+  color: var(--color-primary);
+  font-family: "Fira Code", monospace;
+  font-size: 11px;
+  text-decoration: none;
+
+  border-bottom: 1px solid var(--color-primary);
+  transition: gap 0.3s ease, opacity 0.3s ease;
+}
+
+.career-project-link:hover {
+  gap: 16px;
+  opacity: 0.7;
+}
+
+.career-project-link span {
+  font-size: 15px;
+}

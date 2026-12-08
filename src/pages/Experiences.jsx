@@ -1,5 +1,6 @@
 
 import { useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import Navbar from "../components/navbar";
 import CustomCursor from "../components/customCursor";
 import Footer from "../components/Footer";
@@ -38,49 +39,49 @@ function Experiences() {
       date: "SEPT. 2026 — AUJOURD'HUI",
       company: "SKALE Antony & Orléans",
       role: "Chargée de communication et événementiel",
-      projects: [],
+      link: "/experiences/skale",
     },
     {
       date: "2026",
       company: "Étude de cas 01",
       role: "Projet de développement web",
-      projects: [],
+      link: "/experiences/projet-web-01",
+      isProject: true,
     },
     {
       date: "2026",
       company: "Étude de cas 02",
       role: "Projet de développement web",
-      projects: [],
+      link: "/experiences/projet-web-02",
+      isProject: true,
     },
     {
       date: "SEPT. 2024 — OCT. 2025",
       company: "Team Réussite",
       role: "Responsable communication",
-      projects: [],
+      link: "/experiences/team-reussite",
     },
     {
       date: "SEPT. 2024 — OCT. 2025",
       company: "IME",
       role: "Chargée de missions communication, marketing et événementiel",
-      projects: [],
+      link: "/experiences/ime",
     },
     {
       date: "SEPT. 2023 — SEPT. 2024",
       company: "Annonces-médicales.com",
       role: "Chargée de communication et développement e-business",
-      projects: [],
+      link: "/experiences/annonces-medicales",
     },
     {
       date: "AVR. — MAI 2023",
       company: "Heracles Conseil",
       role: "Apprentie community manager",
-      projects: [],
     },
     {
       date: "JUIL. — DÉC. 2021",
       company: "La Black en Rose",
       role: "Assistante responsable community management et rédaction",
-      projects: [],
     },
   ];
 
@@ -153,13 +154,22 @@ function Experiences() {
 
                   <div className="career-content">
                     <p className="career-index">
-                      {experience.role.includes("Projet de développement")
+                      {experience.isProject
                         ? "PROJET PERSONNEL / FORMATION"
                         : `EXPÉRIENCE ${String(index + 1).padStart(2, "0")}`}
                     </p>
 
                     <h3>{experience.company}</h3>
                     <p className="career-role">{experience.role}</p>
+
+                    {experience.link && (
+                      <Link
+                        to={experience.link}
+                        className="career-project-link"
+                      >
+                        Voir mes réalisations <span>↗</span>
+                      </Link>
+                    )}
                   </div>
                 </article>
               ))}
