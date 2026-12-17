@@ -1,8 +1,11 @@
 
+import { Link } from "react-router-dom";
 import Navbar from "../components/navbar";
 import CustomCursor from "../components/customCursor";
 import Hero from "../components/Hero";
+import Services from "../components/Services";
 import Footer from "../components/Footer";
+import useReveal from "../hooks/useReveal";
 
 const marqueeWords = [
   "Communication digitale",
@@ -15,12 +18,14 @@ const marqueeWords = [
 ];
 
 function Home() {
+  const mainRef = useReveal();
+
   return (
     <div className="app-container">
       <CustomCursor />
       <Navbar />
 
-      <main>
+      <main ref={mainRef}>
         {/* ACCUEIL */}
         <Hero />
 
@@ -46,45 +51,59 @@ function Home() {
             </h2>
 
             <div className="about-content">
-              <p>
-                J'ai toujours été attirée par les univers créatifs, le visuel et
-                tout ce qui touche au digital. Curieuse de nature, j'ai commencé
-                par une licence en langues, avant de poursuivre avec un master
-                en communication digitale en alternance. Un parcours qui m'a
-                permis de découvrir différents horizons et de nourrir mon envie
-                de créer.
+              <p className="reveal-item">
+                Mon point de départ : les langues. Une licence LEA
+                anglais-espagnol, puis un master en communication digitale en
+                alternance, spécialisé en stratégies digitales et innovation.
+                J'en ai gardé une conviction : bien communiquer, c'est savoir
+                traduire. Une idée en message, un message en image, une marque
+                en expérience.
               </p>
 
-              <p>
-                De mes premières expériences en entreprise à mes aventures en
-                freelance, j'ai eu l'occasion de toucher à beaucoup de choses :
-                stratégie de communication, création de contenu, identité
-                visuelle, accompagnement client… J'aime cette polyvalence,
-                passer d'une idée à un projet concret et ne pas rester enfermée
-                dans une seule case. En résumé : je suis plutôt du genre
-                couteau suisse !
+              <p className="reveal-item">
+                Depuis 2021, je construis mon métier sur le terrain, en
+                entreprise comme en freelance : stratégie, création de
+                contenus, community management, identité visuelle,
+                événementiel. Ma polyvalence est ma signature. Je passe de la
+                vision d'ensemble au détail qui fait la différence, sans
+                jamais perdre l'objectif de vue.
               </p>
 
-              <p>
-                Et parce que je ne tiens pas vraiment en place, j'ai aussi décidé
-                d'explorer le développement web pour ajouter une nouvelle corde
-                à mon arc. Je m'intéresse à plein d'univers — mode, food, beauté,
-                tech — et j'adore apprendre, tester et découvrir. Aujourd'hui,
-                j'ai surtout envie de continuer à évoluer, relever de nouveaux
-                défis et vivre de belles expériences, en France comme à
+              <p className="reveal-item">
+                Dernière corde à mon arc : le développement web. Aujourd'hui,
+                une stratégie se pense aussi en pixels et en lignes de code ;
+                je conçois donc des sites au service du message. Curieuse de
+                tout (mode, food, beauté, tech), j'avance avec une envie
+                simple : relever de nouveaux défis, en France comme à
                 l'international.
               </p>
             </div>
 
-            <a href="/experiences" className="about-button">
-              Découvrir mes expériences
+            <Link to="/experiences" className="about-button">
+              Découvrir mon parcours
               <span aria-hidden="true">↗</span>
-            </a>
+            </Link>
 
             <p className="about-signature">
-              CURIEUSE PAR NATURE. CRÉATIVE PAR PASSION.
-              COUTEAU SUISSE PAR EXPÉRIENCE.
+              Curieuse par nature. <em>Créative par passion.</em> Couteau
+              suisse par expérience.
             </p>
+          </div>
+        </section>
+
+        {/* COMPÉTENCES */}
+        <section className="skills-section" id="competences">
+          <div className="skills-container">
+            <div className="skills-heading reveal-item">
+              <p className="section-label">CE QUE JE FAIS — 06 EXPERTISES</p>
+              <h2>
+                Six expertises,
+                <br />
+                <em>une seule vision.</em>
+              </h2>
+            </div>
+
+            <Services />
           </div>
         </section>
       </main>

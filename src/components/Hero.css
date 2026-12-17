@@ -114,6 +114,11 @@
 
 .title-line-two {
   margin-left: 0.6em;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-style: italic;
+  text-transform: none;
+  letter-spacing: -0.02em;
   color: var(--color-orange);
   animation: revealLine 1s cubic-bezier(.2,.8,.2,1) 0.55s both;
 }

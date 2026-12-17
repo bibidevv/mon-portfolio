@@ -24,7 +24,7 @@ function Hero() {
             <span className="name">Abissétou !</span>
           </h1>
 
-          <p className="hero-tag">Chargée de communication digitale</p>
+          <p className="hero-tag">Communication digitale · Création · Web</p>
         </div>
 
         <div className="hero-image">

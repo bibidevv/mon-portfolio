@@ -66,7 +66,7 @@
 .footer-socials a {
   color: var(--color-background);
   text-decoration: none;
-  font-family: "Fira Code", monospace;
+  font-family: var(--font-code);
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.03em;
@@ -94,3 +94,124 @@
   }
 }
 
+
+/* ==============================
+   APPEL AU CONTACT
+============================== */
+
+.footer-cta {
+  position: relative;
+  max-width: 1400px;
+  margin: 0 auto 90px;
+  padding: 70px 0 20px;
+}
+
+.footer-sticker {
+  display: inline-block;
+  margin-bottom: 35px;
+  padding: 9px 18px;
+  font-family: var(--font-code);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--color-text);
+  background: var(--color-yellow);
+  border: 3px solid var(--color-background);
+  border-radius: 50px;
+  transform: rotate(-3deg);
+}
+
+.footer-title {
+  font-size: clamp(52px, 8.5vw, 130px);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+  color: var(--color-background);
+  margin-bottom: 50px;
+}
+
+.footer-title em {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -0.02em;
+  color: var(--color-pink);
+}
+
+.footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.footer-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 28px;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--color-background);
+  border: 3px solid var(--color-background);
+  border-radius: 60px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.footer-button span {
+  transition: transform 0.3s ease;
+}
+
+.footer-button:hover {
+  background: var(--color-background);
+  color: var(--color-text);
+  transform: translate(-3px, -3px);
+  box-shadow: 6px 6px 0 var(--color-pink);
+}
+
+.footer-button:hover span {
+  transform: rotate(45deg);
+}
+
+.footer-button-main {
+  color: var(--color-text);
+  background: var(--color-orange);
+  border-color: var(--color-text);
+  box-shadow: 6px 6px 0 var(--color-yellow);
+}
+
+.footer-button-main:hover {
+  background: var(--color-yellow);
+  box-shadow: 8px 8px 0 var(--color-orange);
+}
+
+@media (max-width: 768px) {
+  .footer-cta {
+    padding-top: 40px;
+    margin-bottom: 60px;
+  }
+
+  .footer-button {
+    font-size: 17px;
+    padding: 15px 22px;
+  }
+}
+
+/* Adresse e-mail bien visible */
+.footer-email {
+  display: inline-block;
+  margin-bottom: 40px;
+  font-family: var(--font-display);
+  font-size: clamp(20px, 3.2vw, 44px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--color-yellow);
+  border-bottom: 3px solid var(--color-yellow);
+  word-break: break-all;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.footer-email:hover {
+  color: var(--color-pink);
+  border-color: var(--color-pink);
+}

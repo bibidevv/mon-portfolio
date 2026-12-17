@@ -1,0 +1,102 @@
+.soon {
+  position: relative;
+  overflow: hidden;
+  min-height: 70vh;
+  padding: 90px 8% 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.soon-shape {
+  position: absolute;
+  right: 6%;
+  top: 50%;
+  translate: 0 -50%;
+  font-size: clamp(160px, 28vw, 380px);
+  line-height: 1;
+  color: var(--color-yellow);
+  -webkit-text-stroke: 4px var(--color-text);
+  animation: soonSpin 22s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes soonSpin {
+  to { transform: rotate(360deg); }
+}
+
+.soon-title {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  font-size: clamp(56px, 9vw, 140px);
+  line-height: 0.92;
+  letter-spacing: -0.05em;
+  margin-bottom: 35px;
+}
+
+.soon-title em {
+  color: var(--color-pink);
+}
+
+.soon-text {
+  position: relative;
+  max-width: 520px;
+  margin-bottom: 40px;
+  padding: 22px 26px;
+  font-size: 17px;
+  background: var(--color-white);
+  border: var(--border);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
+.soon-actions {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+}
+
+.soon-button {
+  padding: 16px 26px;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  background: var(--color-orange);
+  border: var(--border);
+  border-radius: 60px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.soon-button:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.soon-link {
+  font-family: var(--font-code);
+  font-size: 14px;
+  font-weight: 600;
+  border-bottom: 3px solid var(--color-pink);
+}
+
+@media (max-width: 768px) {
+  .soon-shape {
+    top: 30px;
+    right: -30px;
+    translate: none;
+    font-size: 120px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .soon-shape {
+    animation: none;
+  }
+}

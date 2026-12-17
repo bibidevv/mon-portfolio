@@ -26,7 +26,7 @@ function Navbar() {
             <span
               className="nav-indicator"
               style={{
-                transform: `translateX(${activeIndex * 130}px)`,
+                transform: `translateX(${Math.max(activeIndex, 0) * 100}%)`,
                 opacity: activeIndex === -1 ? 0 : 1,
               }}
             />

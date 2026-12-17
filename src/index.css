@@ -20,8 +20,9 @@
   --shadow: 6px 6px 0 var(--color-text);
   --shadow-lg: 10px 10px 0 var(--color-text);
 
-  --font-display: "Bricolage Grotesque", "Fira Sans", sans-serif;
-  --font-main: "Fira Sans", sans-serif;
+  --font-display: "Bricolage Grotesque", "DM Sans", sans-serif;
+  --font-main: "DM Sans", sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
   --font-code: "Fira Code", monospace;
 
   font-family: var(--font-main);
@@ -277,9 +278,11 @@ button {
 .about-title span {
   display: inline-block;
   margin-top: 8px;
-  padding: 0 0.15em 0.06em;
+  padding: 0 0.2em 0.04em;
+  font-family: var(--font-serif);
   font-style: italic;
-  font-weight: 600;
+  font-weight: 400;
+  letter-spacing: -0.02em;
   color: var(--color-white);
   background: var(--color-orange);
   border: var(--border);
@@ -311,7 +314,7 @@ button {
 
 .about-content p:nth-child(2) {
   background: var(--color-yellow-light);
-  transform: translateY(40px);
+  translate: 0 40px;
 }
 
 .about-content p:nth-child(3) {
@@ -332,6 +335,13 @@ button {
   letter-spacing: -0.01em;
   line-height: 1.3;
   color: var(--color-text);
+}
+
+.about-signature em {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 1.15em;
+  color: var(--color-white);
 }
 
 /* Bouton vers les expériences */
@@ -424,7 +434,7 @@ button {
   }
 
   .about-content p:nth-child(2) {
-    transform: none;
+    translate: none;
   }
 
   .about-content p:nth-child(3) {
@@ -463,5 +473,108 @@ button {
 @media (prefers-reduced-motion: reduce) {
   .marquee-track {
     animation: none;
+  }
+}
+
+/* ==============================
+   9. ÉLÉMENTS COMMUNS
+============================== */
+
+/* Petite étiquette au-dessus des titres */
+.section-label {
+  display: inline-block;
+  margin-bottom: 22px;
+  padding: 7px 14px;
+  font-family: var(--font-code);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--color-text);
+  background: var(--color-pink-light);
+  border: var(--border);
+  border-radius: 50px;
+}
+
+/* Mot en italique élégant dans les titres */
+h1 em,
+h2 em {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: -0.02em;
+}
+
+/* Apparition au défilement */
+.reveal-item.reveal-ready {
+  opacity: 0;
+  transform: translateY(45px);
+  filter: blur(5px);
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease,
+    filter 0.8s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease,
+    translate 0.3s ease,
+    rotate 0.3s ease;
+}
+
+.reveal-item.reveal-ready.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  filter: blur(0);
+}
+
+.services-grid .reveal-item:nth-child(3n + 2) { transition-delay: 0.1s; }
+.services-grid .reveal-item:nth-child(3n + 3) { transition-delay: 0.2s; }
+
+/* ==============================
+   10. SECTION COMPÉTENCES
+============================== */
+
+.skills-section {
+  position: relative;
+  padding: 130px 8%;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(31, 26, 28, 0.18) 1.5px, transparent 0) 0 0 / 26px 26px,
+    var(--color-background);
+  border-top: var(--border);
+}
+
+.skills-container {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.skills-heading {
+  margin-bottom: 70px;
+}
+
+.skills-heading h2 {
+  font-size: clamp(48px, 7vw, 100px);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+.skills-heading h2 em {
+  color: var(--color-orange);
+}
+
+@media (max-width: 768px) {
+  .skills-section {
+    padding: 90px 7%;
+  }
+
+  .skills-heading {
+    margin-bottom: 45px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-item.reveal-ready {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: none;
   }
 }

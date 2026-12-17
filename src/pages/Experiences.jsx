@@ -1,38 +1,13 @@
 
-import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import Navbar from "../components/navbar";
 import CustomCursor from "../components/customCursor";
 import Footer from "../components/Footer";
+import useReveal from "../hooks/useReveal";
 import "./Experiences.css";
 
 function Experiences() {
-  const mainRef = useRef(null);
-
-  useEffect(() => {
-    const elements = mainRef.current?.querySelectorAll(".reveal-item");
-
-    if (!elements || !("IntersectionObserver" in window)) return;
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12 }
-    );
-
-    elements.forEach((element) => {
-      element.classList.add("reveal-ready");
-      observer.observe(element);
-    });
-
-    return () => observer.disconnect();
-  }, []);
+  const mainRef = useReveal();
 
   const experiences = [
     {
@@ -116,13 +91,14 @@ function Experiences() {
             </p>
 
             <h1 className="experiences-title">
-              Un parcours qui ne tient pas en une ligne.
+              Un parcours qui ne tient pas <em>en une ligne.</em>
             </h1>
 
             <p className="experiences-description">
-              Des langues à la communication digitale, jusqu'au développement web,
-              mon parcours s'est construit au fil des découvertes, des rencontres et des projets.
-              Chaque expérience m'a permis d'apprendre, d'expérimenter et d'élargir mon champ de compétences.
+              Des langues à la communication digitale, puis au développement
+              web : un parcours construit au fil des rencontres et des projets.
+              Chaque expérience y a ajouté une compétence, un regard, une
+              façon de faire.
             </p>
 
             <div className="experiences-scroll">
@@ -137,7 +113,7 @@ function Experiences() {
           <div className="career-container">
             <div className="career-heading reveal-item">
               <p className="career-label">01 — PARCOURS & PROJETS</p>
-              <h2>Mes expériences</h2>
+              <h2>Mes <em>expériences</em></h2>
             </div>
 
             <div className="career-timeline">
@@ -181,7 +157,7 @@ function Experiences() {
           <div className="education-container">
             <div className="career-heading reveal-item">
               <p className="career-label">02 — FORMATION</p>
-              <h2>Mes diplômes</h2>
+              <h2>Mes <em>diplômes</em></h2>
             </div>
 
             <div className="education-list">
