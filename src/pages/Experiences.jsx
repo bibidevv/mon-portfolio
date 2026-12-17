@@ -18,16 +18,16 @@ function Experiences() {
     },
     {
       date: "2026",
-      company: "Étude de cas 01",
-      role: "Projet de développement web",
-      link: "/experiences/projet-web-01",
+      company: "Souk Sonore",
+      role: "Site d'un festival de musiques : charte, maquettes, base de données et développement",
+      link: "/experiences/souk-sonore",
       isProject: true,
     },
     {
       date: "2026",
-      company: "Étude de cas 02",
-      role: "Projet de développement web",
-      link: "/experiences/projet-web-02",
+      company: "Shadee",
+      role: "Plateforme beauté : moodboard, maquettes responsive et base de données",
+      link: "/experiences/shadee",
       isProject: true,
     },
     {
@@ -57,6 +57,7 @@ function Experiences() {
       date: "JUIL. — DÉC. 2021",
       company: "La Black en Rose",
       role: "Assistante responsable community management et rédaction",
+      link: "/experiences/la-black-en-rose",
     },
   ];
 

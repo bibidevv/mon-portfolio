@@ -268,3 +268,24 @@
     animation: none;
   }
 }
+
+/* Projets freelance */
+.freelance-projects {
+  padding: 130px 8%;
+  background: var(--color-yellow);
+  border-top: var(--border);
+}
+
+.freelance-projects .section-label {
+  background: var(--color-white);
+}
+
+.freelance-projects .freelance-heading h2 em {
+  color: var(--color-pink);
+}
+
+@media (max-width: 768px) {
+  .freelance-projects {
+    padding: 90px 7%;
+  }
+}

@@ -2,6 +2,7 @@
 import Navbar from "../components/navbar";
 import CustomCursor from "../components/customCursor";
 import Services from "../components/Services";
+import ProjectCards from "../components/ProjectCards";
 import Footer from "../components/Footer";
 import useReveal from "../hooks/useReveal";
 import "./Freelance.css";
@@ -77,11 +78,27 @@ function Freelance() {
           </div>
         </section>
 
+        {/* PROJETS */}
+        <section className="freelance-projects">
+          <div className="freelance-container">
+            <div className="freelance-heading reveal-item">
+              <p className="section-label">02 — ILS M'ONT FAIT CONFIANCE</p>
+              <h2>
+                Mes projets
+                <br />
+                <em>freelance.</em>
+              </h2>
+            </div>
+
+            <ProjectCards section="freelance" />
+          </div>
+        </section>
+
         {/* MÉTHODE */}
         <section className="freelance-method">
           <div className="freelance-container">
             <div className="freelance-heading reveal-item">
-              <p className="section-label">02 — COMMENT ON TRAVAILLE</p>
+              <p className="section-label">03 — COMMENT ON TRAVAILLE</p>
               <h2>
                 Une méthode, <em>trois temps.</em>
               </h2>
