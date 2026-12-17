@@ -4,6 +4,16 @@ import CustomCursor from "../components/customCursor";
 import Hero from "../components/Hero";
 import Footer from "../components/Footer";
 
+const marqueeWords = [
+  "Communication digitale",
+  "Stratégie",
+  "Création de contenu",
+  "Identité visuelle",
+  "Community management",
+  "Événementiel",
+  "Développement web",
+];
+
 function Home() {
   return (
     <div className="app-container">
@@ -13,6 +23,15 @@ function Home() {
       <main>
         {/* ACCUEIL */}
         <Hero />
+
+        {/* BANDEAU DÉFILANT */}
+        <div className="marquee" aria-hidden="true">
+          <div className="marquee-track">
+            {[...marqueeWords, ...marqueeWords].map((word, index) => (
+              <span key={`${word}-${index}`}>{word} ✦</span>
+            ))}
+          </div>
+        </div>
 
         {/* À PROPOS */}
         <section className="about-section" id="apropos">

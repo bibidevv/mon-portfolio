@@ -4,42 +4,90 @@
 ============================== */
 
 .experiences-intro {
+  position: relative;
+  overflow: hidden;
   min-height: 75vh;
-  background-color: var(--color-primary);
-  color: var(--color-white);
+  background-color: var(--color-orange);
+  color: var(--color-text);
   padding: 100px 8% 80px;
   display: flex;
   align-items: center;
+  border-block: var(--border);
+}
+
+/* Formes décoratives de l'intro */
+
+.experiences-intro::before {
+  content: "";
+  position: absolute;
+  right: -120px;
+  top: -120px;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: var(--color-yellow);
+  border: var(--border);
+}
+
+.experiences-intro::after {
+  content: "✺";
+  position: absolute;
+  right: 12%;
+  bottom: 8%;
+  font-size: 160px;
+  line-height: 1;
+  color: var(--color-pink);
+  -webkit-text-stroke: 3px var(--color-text);
+  animation: introSpin 20s linear infinite;
+}
+
+@keyframes introSpin {
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .experiences-intro-container {
+  position: relative;
+  z-index: 1;
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
 }
 
 .experiences-label {
+  display: inline-block;
   font-family: "Fira Code", monospace;
   font-size: 12px;
+  font-weight: 600;
   letter-spacing: 2px;
   margin-bottom: 35px;
-  opacity: 0.8;
+  padding: 9px 16px;
+  background: var(--color-white);
+  border: var(--border);
+  border-radius: 50px;
+  box-shadow: 4px 4px 0 var(--color-text);
+  transform: rotate(-2deg);
 }
 
 .experiences-title {
   max-width: 950px;
   font-size: clamp(55px, 8vw, 115px);
-  line-height: 0.98;
-  letter-spacing: -5px;
-  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+  font-weight: 800;
   margin-bottom: 40px;
 }
 
 .experiences-description {
-  max-width: 600px;
+  max-width: 620px;
   font-size: 17px;
   line-height: 1.8;
-  opacity: 0.9;
+  padding: 24px 28px;
+  background: var(--color-background);
+  border: var(--border);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
 }
 
 .experiences-scroll {
@@ -48,7 +96,8 @@
   gap: 14px;
   margin-top: 75px;
   font-family: "Fira Code", monospace;
-  font-size: 10px;
+  font-size: 11px;
+  font-weight: 600;
   letter-spacing: 1.5px;
 }
 
@@ -56,7 +105,7 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background-color: var(--color-white);
+  background-color: var(--color-text);
   animation: scrollPulse 1.5s infinite;
 }
 
@@ -91,17 +140,24 @@
 }
 
 .career-label {
+  display: inline-block;
   font-family: "Fira Code", monospace;
-  font-size: 11px;
+  font-size: 12px;
+  font-weight: 600;
   letter-spacing: 2px;
-  color: var(--color-primary);
-  margin-bottom: 20px;
+  color: var(--color-text);
+  background: var(--color-pink-light);
+  padding: 7px 14px;
+  border: var(--border);
+  border-radius: 50px;
+  margin-bottom: 22px;
 }
 
 .career-heading h2 {
-  font-size: clamp(42px, 6vw, 75px);
-  font-weight: 500;
-  letter-spacing: -3px;
+  font-size: clamp(48px, 7vw, 95px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1;
   color: var(--color-text);
 }
 
@@ -113,7 +169,7 @@
 
 .career-item {
   display: grid;
-  grid-template-columns: 220px 30px 1fr;
+  grid-template-columns: 200px 40px 1fr;
   gap: 25px;
   position: relative;
   padding-bottom: 65px;
@@ -126,12 +182,22 @@
 /* Dates */
 
 .career-date {
+  align-self: start;
+  justify-self: end;
   font-family: "Fira Code", monospace;
-  font-size: 11px;
-  line-height: 1.7;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
   letter-spacing: 0.5px;
-  color: var(--color-primary);
-  padding-top: 5px;
+  color: var(--color-text);
+  background: var(--color-yellow);
+  padding: 8px 12px;
+  border: var(--border);
+  border-radius: 12px;
+  box-shadow: 3px 3px 0 var(--color-text);
+  text-align: center;
+  transform: rotate(-3deg);
+  margin-top: 18px;
 }
 
 /* Ligne et marqueurs */
@@ -147,8 +213,8 @@
   position: absolute;
   top: 0;
   bottom: -65px;
-  width: 1px;
-  background-color: var(--color-border);
+  width: 0;
+  border-left: 3px dashed var(--color-text);
 }
 
 .career-item:last-child .career-marker::before {
@@ -158,41 +224,71 @@
 .career-marker span {
   position: relative;
   z-index: 1;
-  width: 13px;
-  height: 13px;
+  width: 24px;
+  height: 24px;
   border-radius: 50%;
-  background-color: var(--color-primary);
-  border: 3px solid var(--color-background);
-  box-shadow: 0 0 0 1px var(--color-primary);
-  margin-top: 3px;
+  background-color: var(--color-pink);
+  border: var(--border);
+  margin-top: 26px;
+}
+
+.career-item:nth-child(3n + 2) .career-marker span {
+  background-color: var(--color-orange);
+}
+
+.career-item:nth-child(3n + 3) .career-marker span {
+  background-color: var(--color-yellow);
 }
 
 /* Contenu */
 
 .career-content {
-  padding-bottom: 10px;
+  padding: 28px 32px;
+  background: var(--color-white);
+  border: var(--border);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.career-item:hover .career-content {
+  transform: translate(-3px, -3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.career-item:nth-child(3n + 1):hover .career-content {
+  background: var(--color-pink-light);
+}
+
+.career-item:nth-child(3n + 2):hover .career-content {
+  background: #FFD9C2;
+}
+
+.career-item:nth-child(3n + 3):hover .career-content {
+  background: var(--color-yellow-light);
 }
 
 .career-index {
   font-family: "Fira Code", monospace;
-  font-size: 10px;
+  font-size: 11px;
+  font-weight: 600;
   letter-spacing: 1.5px;
-  color: #92928A;
+  color: var(--color-orange);
   margin-bottom: 12px;
 }
 
 .career-content h3 {
-  font-size: clamp(23px, 3vw, 34px);
-  font-weight: 500;
-  letter-spacing: -1px;
+  font-size: clamp(25px, 3vw, 38px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
   color: var(--color-text);
   margin-bottom: 10px;
 }
 
 .career-role {
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.7;
-  color: #66665F;
+  color: var(--color-text);
 }
 
 /* ==============================
@@ -200,11 +296,28 @@
 ============================== */
 
 .education-section {
-  background-color: #DCE0B8;
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-yellow);
+  border-top: var(--border);
   padding: 120px 8%;
 }
 
+.education-section::after {
+  content: "";
+  position: absolute;
+  right: -80px;
+  bottom: -80px;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: var(--color-pink);
+  border: var(--border);
+}
+
 .education-container {
+  position: relative;
+  z-index: 1;
   max-width: 1200px;
   margin: 0 auto;
 }
@@ -214,38 +327,55 @@
 }
 
 .education-section .career-label {
-  color: var(--color-text);
+  background: var(--color-white);
 }
 
 .education-list {
-  border-top: 1px solid rgba(37, 37, 31, 0.2);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
 }
 
 .education-item {
-  display: grid;
-  grid-template-columns: 220px 1fr;
-  gap: 25px;
-  padding: 35px 0;
-  border-bottom: 1px solid rgba(37, 37, 31, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 30px;
+  background: var(--color-background);
+  border: var(--border);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
+.education-item:nth-child(2) {
+  rotate: 1.5deg;
+}
+
+.education-item:nth-child(3) {
+  rotate: -1.5deg;
 }
 
 .education-date {
-  font-family: "Fira Code", monospace;
-  font-size: 12px;
-  color: var(--color-primary);
-  padding-top: 5px;
+  align-self: flex-start;
+  font-family: var(--font-display);
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-pink);
+  text-shadow: 3px 3px 0 var(--color-text);
 }
 
 .education-item h3 {
-  font-size: 23px;
-  font-weight: 500;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
   color: var(--color-text);
   margin-bottom: 8px;
 }
 
 .education-item p {
-  font-size: 14px;
-  color: #66665F;
+  font-size: 15px;
+  color: var(--color-text);
   line-height: 1.6;
 }
 
@@ -303,13 +433,16 @@
 
 @media screen and (max-width: 900px) {
   .career-item {
-    grid-template-columns: 160px 25px 1fr;
+    grid-template-columns: 140px 30px 1fr;
     gap: 18px;
   }
 
-  .education-item {
-    grid-template-columns: 160px 1fr;
-    gap: 18px;
+  .education-list {
+    grid-template-columns: 1fr;
+  }
+
+  .career-date {
+    justify-self: start;
   }
 }
 
@@ -358,6 +491,14 @@
     bottom: -50px;
   }
 
+  .career-marker span {
+    margin-top: 6px;
+  }
+
+  .career-date {
+    margin-top: 0;
+  }
+
   .career-content {
     grid-column: 1;
     grid-row: 2;
@@ -372,13 +513,21 @@
   }
 
   .education-item {
-    grid-template-columns: 1fr;
-    gap: 12px;
-    padding: 28px 0;
+    padding: 24px;
   }
 
   .education-item h3 {
     font-size: 21px;
+  }
+
+  .career-content {
+    padding: 22px;
+  }
+
+  .experiences-intro::after {
+    font-size: 90px;
+    right: 6%;
+    bottom: 4%;
   }
 }
 
@@ -406,7 +555,8 @@
     transition: none;
   }
 
-  .scroll-dot {
+  .scroll-dot,
+  .experiences-intro::after {
     animation: none;
   }
 }
@@ -419,18 +569,23 @@
   margin-top: 18px;
   padding-bottom: 5px;
 
-  color: var(--color-primary);
+  padding: 9px 16px;
+  color: var(--color-text);
+  background: var(--color-yellow);
   font-family: "Fira Code", monospace;
-  font-size: 11px;
+  font-size: 12px;
+  font-weight: 600;
   text-decoration: none;
 
-  border-bottom: 1px solid var(--color-primary);
-  transition: gap 0.3s ease, opacity 0.3s ease;
+  border: var(--border);
+  border-radius: 50px;
+  box-shadow: 3px 3px 0 var(--color-text);
+  transition: gap 0.3s ease, background 0.3s ease;
 }
 
 .career-project-link:hover {
   gap: 16px;
-  opacity: 0.7;
+  background: var(--color-pink);
 }
 
 .career-project-link span {

@@ -1,12 +1,11 @@
-
 /* ==============================
    HERO PRINCIPAL
 ============================== */
 
 .hero {
   position: relative;
-  min-height: calc(100vh - 100px);
-  padding: 55px 0 45px;
+  min-height: calc(100vh - 120px);
+  padding: 40px 6% 90px;
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -16,9 +15,69 @@
   position: relative;
   z-index: 2;
   width: 100%;
-  min-height: 650px;
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: 620px;
   display: flex;
   align-items: center;
+}
+
+/* ==============================
+   FORMES GRAPHIQUES
+============================== */
+
+.hero-shapes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.shape {
+  position: absolute;
+  display: block;
+}
+
+.shape-circle {
+  top: 6%;
+  left: 42%;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: var(--color-orange);
+  border: var(--border);
+  animation: floating 5s ease-in-out infinite;
+}
+
+.shape-star {
+  bottom: 9%;
+  left: 3%;
+  font-size: 120px;
+  line-height: 1;
+  color: var(--color-pink);
+  -webkit-text-stroke: 3px var(--color-text);
+  animation: spin 18s linear infinite;
+}
+
+.shape-pill {
+  top: 14%;
+  right: -60px;
+  width: 260px;
+  height: 90px;
+  border-radius: 60px;
+  background: var(--color-pink-light);
+  border: var(--border);
+  transform: rotate(-25deg);
+}
+
+.shape-sparkle {
+  bottom: 20%;
+  left: 52%;
+  font-size: 60px;
+  line-height: 1;
+  color: var(--color-yellow);
+  -webkit-text-stroke: 2px var(--color-text);
+  animation: pulse 2.4s ease-in-out infinite;
 }
 
 /* ==============================
@@ -27,18 +86,19 @@
 
 .hero-text {
   position: relative;
-  z-index: 2;
-  width: 85%;
+  z-index: 3;
+  width: 62%;
 }
 
 .hero-title {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  font-size: clamp(90px, 12vw, 175px);
-  line-height: 1.05;
-  letter-spacing: -0.085em;
-  font-weight: 600;
+  font-family: var(--font-display);
+  font-size: clamp(80px, 10.5vw, 170px);
+  line-height: 0.92;
+  letter-spacing: -0.055em;
+  font-weight: 800;
   text-transform: uppercase;
 }
 
@@ -46,7 +106,6 @@
 .title-line-two {
   display: block;
   color: var(--color-text);
-  margin-left: 0;
 }
 
 .title-line-one {
@@ -54,22 +113,39 @@
 }
 
 .title-line-two {
-  margin-left: 0px;
+  margin-left: 0.6em;
+  color: var(--color-orange);
   animation: revealLine 1s cubic-bezier(.2,.8,.2,1) 0.55s both;
 }
 
 .name {
-  color: var(--color-primary);
-  font-style: italic;
   display: inline-block;
+  margin-top: 0.12em;
+  padding: 0.04em 0.18em 0.1em;
+  color: var(--color-white);
+  background: var(--color-pink);
+  border: 4px solid var(--color-text);
+  border-radius: 0.18em;
+  box-shadow: 10px 10px 0 var(--color-text);
+  font-style: italic;
+  text-transform: none;
+  rotate: -3deg;
   animation: revealLine 1s cubic-bezier(.2,.8,.2,1) 0.7s both;
 }
 
-.hero-description {
-  max-width: 350px;
+.hero-tag {
+  display: inline-block;
   margin-top: 45px;
-  font-size: 15px;
-  line-height: 1.7;
+  padding: 10px 18px;
+  font-family: var(--font-code);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  background: var(--color-yellow);
+  border: var(--border);
+  border-radius: 50px;
+  box-shadow: 4px 4px 0 var(--color-text);
   animation: fadeIn 1s ease 0.9s both;
 }
 
@@ -79,21 +155,34 @@
 
 .hero-image {
   position: absolute;
-  right: 1%;
+  right: 0;
   top: 50%;
   transform: translateY(-50%);
-  width: 700px;
+  width: min(42vw, 560px);
   display: flex;
   flex-direction: column;
   align-items: center;
+  z-index: 2;
 }
 
-.hero-image img {
-  display: block;
+.hero-disc {
+  position: relative;
   width: 100%;
-  height: auto;
-  object-fit: contain;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--color-yellow);
+  border: 4px solid var(--color-text);
+  box-shadow: 14px 14px 0 var(--color-orange), 14px 14px 0 4px var(--color-text);
+  overflow: hidden;
   animation: floating 4s ease-in-out infinite;
+}
+
+.hero-disc img {
+  display: block;
+  width: 130%;
+  height: auto;
+  margin: -6% 0 0 -15%;
+  object-fit: contain;
 }
 
 /* ==============================
@@ -101,15 +190,19 @@
 ============================== */
 
 .hero-bubble {
-  position: relative;
-  z-index: 2;
+  position: absolute;
+  top: 2%;
+  left: -18%;
+  z-index: 3;
   background: var(--color-white);
   color: var(--color-text);
   padding: 14px 22px;
-  border-radius: 20px;
-  font-size: 15px;
-  margin-bottom: 15px;
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  border: var(--border);
+  border-radius: 24px 24px 24px 4px;
+  box-shadow: 5px 5px 0 var(--color-text);
+  font-size: 16px;
+  font-weight: 600;
+  rotate: -4deg;
   animation: fadeIn 1s ease 0.7s both;
 }
 
@@ -144,16 +237,30 @@
 }
 
 @keyframes floating {
-  0% {
+  0%,
+  100% {
     transform: translateY(0);
   }
 
   50% {
     transform: translateY(-15px);
   }
+}
 
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0%,
   100% {
-    transform: translateY(0);
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(0.75);
   }
 }
 
@@ -161,10 +268,10 @@
    TABLETTES ET MOBILES
 ============================== */
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .hero {
-    min-height: calc(100svh - 150px);
-    padding: 35px 0;
+    min-height: auto;
+    padding: 30px 6% 80px;
   }
 
   .hero-content {
@@ -178,16 +285,17 @@
   }
 
   .hero-title {
-    font-size: clamp(48px, 10vw, 75px);
-    line-height: 1;
+    font-size: clamp(52px, 13vw, 100px);
   }
 
-  .title-line-two {
-    margin-left: 15px;
+  .name {
+    box-shadow: 6px 6px 0 var(--color-text);
+    border-width: 3px;
   }
 
-  .hero-description {
+  .hero-tag {
     margin-top: 30px;
+    font-size: 11px;
   }
 
   .hero-image {
@@ -195,8 +303,37 @@
     top: auto;
     right: auto;
     transform: none;
-    width: min(80%, 350px);
-    margin: 30px auto 0;
+    width: min(78%, 360px);
+    margin: 70px auto 0;
+  }
+
+  .hero-bubble {
+    top: -40px;
+    left: -10%;
+    font-size: 14px;
+  }
+
+  .shape-circle {
+    left: auto;
+    right: 8%;
+    top: 3%;
+    width: 60px;
+    height: 60px;
+  }
+
+  .shape-star {
+    font-size: 80px;
+    bottom: 4%;
+  }
+
+  .shape-pill {
+    display: none;
+  }
+
+  .shape-sparkle {
+    left: auto;
+    right: 6%;
+    bottom: 40%;
   }
 }
 
