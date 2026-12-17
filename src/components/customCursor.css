@@ -6,7 +6,8 @@
   width: 14px;
   height: 14px;
   border-radius: 50%;
-  background: var(--color-primary);
+  background: var(--color-pink);
+  border: 2px solid var(--color-text);
   pointer-events: none;
   z-index: 99999;
   transform: translate(-50%, -50%);
@@ -19,7 +20,7 @@
 .custom-cursor.hovering {
   width: 35px;
   height: 35px;
-  background: rgba(116, 125, 34, 0.25);
+  background: rgba(255, 210, 63, 0.6);
 }
 
 @media (hover: hover) and (pointer: fine) {
