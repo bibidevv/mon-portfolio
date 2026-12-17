@@ -1,0 +1,107 @@
+/* ==============================
+   CARTES COMPÉTENCES / SERVICES
+============================== */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 280px;
+  padding: 30px;
+  background: var(--color-white);
+  border: var(--border);
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+  transition:
+    translate 0.3s cubic-bezier(.2,.8,.2,1),
+    rotate 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.service-card:hover {
+  translate: -4px -4px;
+  rotate: -1deg;
+  box-shadow: var(--shadow-lg);
+}
+
+.service-pink:hover { background: var(--color-pink-light); }
+.service-yellow:hover { background: var(--color-yellow-light); }
+.service-orange:hover { background: #FFD9C2; }
+
+.service-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: auto;
+  padding-bottom: 40px;
+}
+
+.service-icon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border: var(--border);
+  border-radius: 50%;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--color-text);
+  transition: transform 0.5s cubic-bezier(.2,.8,.2,1);
+}
+
+.service-card:hover .service-icon {
+  transform: rotate(20deg) scale(1.08);
+}
+
+.service-pink .service-icon { background: var(--color-pink); }
+.service-yellow .service-icon { background: var(--color-yellow); }
+.service-orange .service-icon { background: var(--color-orange); }
+
+.service-number {
+  font-family: var(--font-code);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.service-card h3 {
+  font-size: 26px;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+@media (max-width: 1000px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .service-card {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  .service-top {
+    padding-bottom: 28px;
+  }
+}

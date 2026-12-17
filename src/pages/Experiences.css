@@ -383,22 +383,6 @@
    ANIMATIONS AU SCROLL
 ============================== */
 
-.reveal-item.reveal-ready {
-  opacity: 0;
-  transform: translateY(45px);
-  filter: blur(5px);
-  transition:
-    opacity 0.8s ease,
-    transform 0.8s ease,
-    filter 0.8s ease;
-}
-
-.reveal-item.reveal-ready.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-  filter: blur(0);
-}
-
 /* Apparition successive de la timeline */
 
 .career-item:nth-child(2) {
@@ -590,4 +574,17 @@
 
 .career-project-link span {
   font-size: 15px;
+}
+/* Mots en italique dans les titres */
+.experiences-title em {
+  color: var(--color-white);
+  -webkit-text-stroke: 0;
+}
+
+.career-heading h2 em {
+  color: var(--color-pink);
+}
+
+.education-section .career-heading h2 em {
+  color: var(--color-orange);
 }

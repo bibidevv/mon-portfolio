@@ -163,8 +163,14 @@
     padding: 11px;
   }
 
-  .navbar-contact span {
+  .navbar-contact span:first-child {
     display: none;
+  }
+
+  .navbar-contact {
+    width: 46px;
+    height: 46px;
+    justify-content: center;
   }
 
   .navbar-link {
