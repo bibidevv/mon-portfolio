@@ -196,3 +196,22 @@
     padding: 15px 22px;
   }
 }
+
+/* Adresse e-mail bien visible */
+.footer-email {
+  display: inline-block;
+  margin-bottom: 40px;
+  font-family: var(--font-display);
+  font-size: clamp(20px, 3.2vw, 44px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--color-yellow);
+  border-bottom: 3px solid var(--color-yellow);
+  word-break: break-all;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.footer-email:hover {
+  color: var(--color-pink);
+  border-color: var(--color-pink);
+}

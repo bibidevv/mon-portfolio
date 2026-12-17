@@ -52,30 +52,30 @@ function Home() {
 
             <div className="about-content">
               <p className="reveal-item">
-                J'ai toujours été attirée par les univers créatifs, le visuel
-                et tout ce qui touche au digital. Curieuse de nature, j'ai
-                commencé par une licence en langues étrangères, avant de
-                poursuivre avec un master en communication digitale en
-                alternance. Un parcours qui m'a ouvert à différents horizons
-                et a nourri mon envie de créer.
+                Mon point de départ : les langues. Une licence LEA
+                anglais-espagnol, puis un master en communication digitale en
+                alternance, spécialisé en stratégies digitales et innovation.
+                J'en ai gardé une conviction : bien communiquer, c'est savoir
+                traduire. Une idée en message, un message en image, une marque
+                en expérience.
               </p>
 
               <p className="reveal-item">
-                De mes premières expériences en entreprise à mes aventures en
-                freelance, j'ai touché à beaucoup de choses : stratégie de
-                communication, création de contenu, identité visuelle,
-                accompagnement client… J'aime cette polyvalence, passer d'une
-                idée à un projet concret et ne pas rester enfermée dans une
-                seule case. En résumé : je suis plutôt du genre couteau suisse !
+                Depuis 2021, je construis mon métier sur le terrain, en
+                entreprise comme en freelance : stratégie, création de
+                contenus, community management, identité visuelle,
+                événementiel. Ma polyvalence est ma signature. Je passe de la
+                vision d'ensemble au détail qui fait la différence, sans
+                jamais perdre l'objectif de vue.
               </p>
 
               <p className="reveal-item">
-                Et comme je ne tiens pas vraiment en place, je me suis aussi
-                lancée dans le développement web pour ajouter une corde à mon
-                arc. Mode, food, beauté, tech : j'adore apprendre, tester et
-                découvrir. Aujourd'hui, j'ai envie de continuer à évoluer, de
-                relever de nouveaux défis et de vivre de belles expériences,
-                en France comme à l'international.
+                Dernière corde à mon arc : le développement web. Aujourd'hui,
+                une stratégie se pense aussi en pixels et en lignes de code ;
+                je conçois donc des sites au service du message. Curieuse de
+                tout (mode, food, beauté, tech), j'avance avec une envie
+                simple : relever de nouveaux défis, en France comme à
+                l'international.
               </p>
             </div>
 
@@ -95,11 +95,11 @@ function Home() {
         <section className="skills-section" id="competences">
           <div className="skills-container">
             <div className="skills-heading reveal-item">
-              <p className="section-label">CE QUE JE FAIS — 06 SUPER-POUVOIRS</p>
+              <p className="section-label">CE QUE JE FAIS — 06 EXPERTISES</p>
               <h2>
-                Une seule personne,
+                Six expertises,
                 <br />
-                <em>plein de casquettes.</em>
+                <em>une seule vision.</em>
               </h2>
             </div>
 

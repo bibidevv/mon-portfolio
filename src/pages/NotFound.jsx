@@ -23,8 +23,8 @@ function NotFound() {
         </h1>
 
         <p className="soon-text">
-          Cette page est encore en préparation. Je peaufine les derniers
-          détails pour vous montrer mes réalisations sous leur meilleur jour.
+          Cette page est en préparation. Je peaufine les derniers détails
+          pour présenter ce projet comme il le mérite. Revenez vite !
         </p>
 
         <div className="soon-actions">

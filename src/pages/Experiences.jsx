@@ -95,9 +95,10 @@ function Experiences() {
             </h1>
 
             <p className="experiences-description">
-              Des langues à la communication digitale, jusqu'au développement web,
-              mon parcours s'est construit au fil des découvertes, des rencontres et des projets.
-              Chaque expérience m'a permis d'apprendre, d'expérimenter et d'élargir mon champ de compétences.
+              Des langues à la communication digitale, puis au développement
+              web : un parcours construit au fil des rencontres et des projets.
+              Chaque expérience y a ajouté une compétence, un regard, une
+              façon de faire.
             </p>
 
             <div className="experiences-scroll">

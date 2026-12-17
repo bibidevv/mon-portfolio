@@ -9,18 +9,18 @@ import "./Freelance.css";
 const steps = [
   {
     number: "01",
-    title: "On fait connaissance",
-    text: "Vous me parlez de votre projet, de vos objectifs et de votre univers. J'écoute, je pose (beaucoup) de questions.",
+    title: "Écouter",
+    text: "Un premier échange pour comprendre votre projet, vos enjeux, votre cible et vos contraintes. Les bonnes questions avant les bonnes réponses.",
   },
   {
     number: "02",
-    title: "J'imagine",
-    text: "Je vous propose une stratégie et des pistes créatives adaptées à votre cible et à votre budget.",
+    title: "Imaginer",
+    text: "Une recommandation claire : stratégie, pistes créatives, planning et budget. Vous savez exactement où l'on va, et pourquoi.",
   },
   {
     number: "03",
-    title: "On donne vie au projet",
-    text: "Création, mise en ligne, animation : on avance ensemble, étape par étape, jusqu'au résultat.",
+    title: "Déployer",
+    text: "Création, mise en ligne, animation, suivi des résultats. On avance ensemble et on ajuste en cours de route.",
   },
 ];
 
@@ -45,9 +45,9 @@ function Freelance() {
             </h1>
 
             <p className="freelance-description">
-              Marques, associations, entrepreneur·es : je vous accompagne pour
-              construire une communication qui vous ressemble, de la stratégie
-              jusqu'au moindre visuel.
+              Marques, associations, entrepreneur·es : je conçois une
+              communication qui vous ressemble et qui sert vos objectifs, de
+              la stratégie jusqu'au dernier pixel.
             </p>
 
             <a href="#contact" className="freelance-button">
@@ -67,7 +67,9 @@ function Freelance() {
             <div className="freelance-heading reveal-item">
               <p className="section-label">01 — CE QUE JE PROPOSE</p>
               <h2>
-                Mes <em>services</em>
+                Ce que je fais
+                <br />
+                <em>pour vous.</em>
               </h2>
             </div>
 
@@ -81,7 +83,7 @@ function Freelance() {
             <div className="freelance-heading reveal-item">
               <p className="section-label">02 — COMMENT ON TRAVAILLE</p>
               <h2>
-                Simple, <em>en trois temps.</em>
+                Une méthode, <em>trois temps.</em>
               </h2>
             </div>
 
