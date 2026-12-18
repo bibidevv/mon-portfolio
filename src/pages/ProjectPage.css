@@ -248,6 +248,80 @@
    GALERIE
 ============================== */
 
+/* ==============================
+   RÉCIT DU PROJET
+============================== */
+.project-story {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 34px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 90px 8% 0;
+}
+
+.project-story-card {
+  padding: 36px 34px 34px;
+  background: var(--color-white);
+  border: var(--border);
+  border-radius: 28px;
+  box-shadow: var(--shadow-lg);
+}
+
+.project-story-card:nth-child(2) {
+  background: var(--color-yellow-light);
+  translate: 0 40px;
+}
+
+.project-story-card h2 {
+  margin: 14px 0 16px;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.project-story-card h2 em {
+  color: var(--color-pink);
+}
+
+.project-story-text {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.project-story-card ul {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.project-story-card li {
+  position: relative;
+  padding-left: 28px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.project-story-card li::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  color: var(--color-orange);
+}
+
+@media (max-width: 900px) {
+  .project-story {
+    grid-template-columns: 1fr;
+    padding: 60px 7% 0;
+  }
+
+  .project-story-card:nth-child(2) {
+    translate: none;
+  }
+}
+
 .project-gallery-section {
   padding: 110px 8% 120px;
 }
