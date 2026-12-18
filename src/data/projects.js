@@ -21,7 +21,7 @@ const projects = [
     role: "Chargée de communication et événementiel",
     color: "orange",
     intro:
-      "Chez SKALE Antony, j'ai porté la communication et l'événementiel à destination des étudiants, avec un double objectif : faire grandir la notoriété de l'école et faire vivre le campus en impliquant les élèves. Des événements organisés de A à Z en autonomie, des flyers aux vidéos pour les réseaux sociaux, une communauté WhatsApp pour toute la promotion et des campagnes SMS et e-mailing ciblées.",
+      "Chez SKALE Antony, j'ai porté la communication et l'événementiel à destination des étudiants, avec un double objectif : faire grandir la notoriété de l'école et faire vivre le campus en impliquant les élèves. Des événements organisés de A à Z en autonomie, des flyers aux vidéos pour les réseaux sociaux, une communauté WhatsApp pour toute la promotion, et des campagnes SMS et e-mailing segmentées pour soutenir aussi les inscriptions.",
     missions: ["Communication", "Organisation d'événements", "Création de flyers", "Vidéos réseaux sociaux", "Communauté WhatsApp", "Programme ambassadeurs", "Campagnes SMS", "E-mailing", "Segmentation des cibles"],
     stats: [
       { value: "70 %", label: "de taux de participation moyen aux événements" },
@@ -46,13 +46,23 @@ const projects = [
         label: "02 — LA COMMUNICATION",
         title: "Faire venir,",
         highlight: "puis faire revivre.",
-        text: "Pour que chaque message soit vu par tous, j'ai créé une communauté WhatsApp réunissant toute la promotion, avec des sous-groupes dédiés aux ambassadeurs. Avant chaque événement, je mobilisais les élèves ; après, je le racontais en vidéo sur les réseaux sociaux. Les campagnes SMS et e-mailing complétaient le dispositif, avec un message adapté à chaque cible.",
+        text: "Pour que chaque message soit vu par tous, j'ai créé une communauté WhatsApp réunissant toute la promotion, avec des sous-groupes dédiés aux ambassadeurs. Avant chaque événement, je mobilisais les élèves ; après, je le racontais en vidéo sur les réseaux sociaux.",
         items: [
           "Communauté WhatsApp de toute la promotion",
           "Sous-groupes dédiés aux ambassadeurs",
           "Vidéos réseaux sociaux pour chaque événement",
-          "Campagnes SMS ciblées",
-          "E-mailing avec segmentation des cibles",
+        ],
+      },
+      {
+        label: "03 — LES CAMPAGNES",
+        title: "Le bon message,",
+        highlight: "à la bonne cible.",
+        text: "Au-delà des événements, j'ai mené des campagnes SMS et e-mailing pour soutenir les inscriptions à l'école. Pour chaque envoi, je segmentais l'audience afin d'adresser un message adapté à chaque cible.",
+        items: [
+          "Relances « Il reste encore des places dans nos formations » pour stimuler les appels",
+          "Invitations à s'inscrire aux journées portes ouvertes",
+          "Segmentation des cibles à chaque envoi",
+          "50 % de taux d'ouverture sur l'e-mailing",
         ],
       },
     ],
