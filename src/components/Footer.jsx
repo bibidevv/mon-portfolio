@@ -9,13 +9,13 @@ function Footer() {
       {/* APPEL À LA PRISE DE CONTACT */}
       <div className="footer-cta">
         <span className="footer-sticker" aria-hidden="true">
-          ✦ Ouverte aux nouveaux projets ✦
+          ✦ Disponible immédiatement ✦
         </span>
 
         <h2 className="footer-title">
-          Une idée en tête&nbsp;?
+          À la recherche d'un CDI
           <br />
-          <em>Faisons-la exister.</em>
+          <em>en brand content ou communication.</em>
         </h2>
 
         <a href={`mailto:${EMAIL}`} className="footer-email">

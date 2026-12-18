@@ -208,7 +208,6 @@ const projects = [
     stats: [
       { value: "+80K", label: "likes cumulés sur deux plateformes" },
       { value: "+600K", label: "vues cumulées sur deux plateformes" },
-      { value: "518,9K", label: "vues sur le carrousel viral" },
     ],
     story: [
       {
@@ -240,12 +239,9 @@ const projects = [
         highlight: "au bon moment.",
         text: "Le post dont je suis la plus fière : un carrousel TikTok publié en rebondissant immédiatement sur la trend « Dangerously in Love ». Une boisson, un plat, une gourmandise : chaque slide fait écho aux paroles, et le post est devenu viral.",
         items: [
-          "518,9K vues",
-          "77,5K likes",
-          "25,4K partages",
-          "5 162 enregistrements",
-          "651 commentaires",
+          "Veille des tendances TikTok",
           "Une réactivité immédiate sur la trend",
+          "Un post devenu viral",
         ],
       },
     ],

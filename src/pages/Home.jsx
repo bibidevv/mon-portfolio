@@ -83,8 +83,11 @@ function Home() {
             </Link>
 
             <p className="about-signature">
-              Curieuse par nature. <em>Créative par passion.</em> Couteau
-              suisse par expérience.
+              Je donne une histoire et une image aux marques,{" "}
+              <em>
+                et je les fais vivre en vidéo, sur les réseaux et sur le
+                terrain.
+              </em>
             </p>
           </div>
         </section>
