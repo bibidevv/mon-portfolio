@@ -33,13 +33,14 @@ const projects = [
         label: "01 — LES ÉVÉNEMENTS",
         title: "Des événements pensés",
         highlight: "de A à Z, en autonomie.",
-        text: "J'ai géré seule l'organisation de chaque événement, de l'idée au jour J, et créé tous les flyers pour donner envie aux élèves de venir. Pour m'appuyer sur le terrain, j'ai recruté moi-même des ambassadeurs étudiants et coordonné leur participation aux événements.",
+        text: "J'ai géré seule l'organisation de chaque événement, de l'idée au jour J, et créé tous les flyers pour donner envie aux élèves de venir. Pour m'appuyer sur le terrain, j'ai recruté moi-même des ambassadeurs étudiants et coordonné leur participation aux événements. Après chaque événement, j'envoyais une enquête de satisfaction pour mesurer l'impact et ajuster le suivant.",
         items: [
           "Journée d'intégration « SKALE WAR » au laser game",
           "Soirée loup-garou pour Halloween",
           "Erasmus Days",
           "Un flyer créé pour chaque événement",
           "Recrutement et coordination des ambassadeurs étudiants",
+          "Enquête de satisfaction envoyée après chaque événement",
         ],
       },
       {
