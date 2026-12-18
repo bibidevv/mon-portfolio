@@ -17,11 +17,11 @@ const projects = [
     section: "experiences",
     name: "SKALE",
     subtitle: "Antony & Orléans",
-    period: "Sept. 2026 — aujourd'hui",
+    period: "Sept. 2026 — Nov. 2026",
     role: "Chargée de communication et événementiel",
     color: "orange",
     intro:
-      "Mon poste actuel : je pilote la communication et l'événementiel de SKALE sur ses deux sites, à Antony et à Orléans.",
+      "J'ai piloté la communication et l'événementiel de SKALE sur ses deux sites, à Antony et à Orléans.",
     missions: ["Communication", "Événementiel", "Réseaux sociaux"],
     images: [],
   },
@@ -180,6 +180,7 @@ const projects = [
     ],
     stats: [
       { value: "15K €", label: "levés en crowdfunding, pour un objectif de 10K €" },
+      { value: "710", label: "contributeur·rices à la campagne" },
       { value: "+20K", label: "likes cumulés sur les 20 vidéos de la campagne" },
       { value: "50K", label: "vues cumulées pendant la campagne" },
       { value: "30 %", label: "de taux d'engagement (commentaires et partages)" },
@@ -190,7 +191,7 @@ const projects = [
         label: "01 — LA CAMPAGNE",
         title: "Une campagne d'acquisition",
         highlight: "qui dépasse son objectif.",
-        text: "Pour sa campagne de crowdfunding sur Ulule, j'ai construit la stratégie et pris en main tout le contenu : 20 vidéos pensées pour attirer de nouveaux soutiens, raconter la marque et donner envie de passer à l'action. Résultat : 15K € levés, soit 150 % de l'objectif.",
+        text: "Pour sa campagne de crowdfunding sur Ulule, j'ai construit la stratégie et pris en main tout le contenu : 20 vidéos pensées pour attirer de nouveaux soutiens, raconter la marque et donner envie de passer à l'action. Résultat : 710 contributeur·rices et 15K € levés, soit 150 % de l'objectif.",
         items: [
           "Stratégie de la campagne d'acquisition",
           "Calendrier éditorial",
