@@ -21,8 +21,8 @@ const projects = [
     role: "Chargée de communication et événementiel",
     color: "orange",
     intro:
-      "Chez SKALE Antony, j'ai porté la communication et l'événementiel de A à Z : des événements étudiants imaginés, organisés et promus en autonomie, des flyers aux vidéos pour les réseaux sociaux, et des campagnes SMS et e-mailing ciblées, avec une segmentation de l'audience à chaque envoi.",
-    missions: ["Communication", "Organisation d'événements", "Création de flyers", "Vidéos réseaux sociaux", "Campagnes SMS", "E-mailing", "Segmentation des cibles"],
+      "Chez SKALE Antony, j'ai porté la communication et l'événementiel à destination des étudiants, avec un double objectif : faire grandir la notoriété de l'école et faire vivre le campus en impliquant les élèves. Des événements organisés de A à Z en autonomie, des flyers aux vidéos pour les réseaux sociaux, une communauté WhatsApp pour toute la promotion et des campagnes SMS et e-mailing ciblées.",
+    missions: ["Communication", "Organisation d'événements", "Création de flyers", "Vidéos réseaux sociaux", "Communauté WhatsApp", "Programme ambassadeurs", "Campagnes SMS", "E-mailing", "Segmentation des cibles"],
     stats: [
       { value: "70 %", label: "de taux de participation moyen aux événements" },
       { value: "80 %", label: "de satisfaction des élèves, d'après une étude réalisée" },
@@ -33,20 +33,23 @@ const projects = [
         label: "01 — LES ÉVÉNEMENTS",
         title: "Des événements pensés",
         highlight: "de A à Z, en autonomie.",
-        text: "J'ai géré seule l'organisation de chaque événement, de l'idée au jour J, et créé tous les flyers pour donner envie aux élèves de venir.",
+        text: "J'ai géré seule l'organisation de chaque événement, de l'idée au jour J, et créé tous les flyers pour donner envie aux élèves de venir. Pour m'appuyer sur le terrain, j'ai recruté moi-même des ambassadeurs étudiants et coordonné leur participation aux événements.",
         items: [
           "Journée d'intégration « SKALE WAR » au laser game",
           "Soirée loup-garou pour Halloween",
           "Erasmus Days",
           "Un flyer créé pour chaque événement",
+          "Recrutement et coordination des ambassadeurs étudiants",
         ],
       },
       {
         label: "02 — LA COMMUNICATION",
         title: "Faire venir,",
         highlight: "puis faire revivre.",
-        text: "Avant chaque événement, je mobilisais les élèves ; après, je le racontais en vidéo sur les réseaux sociaux. Les campagnes SMS et e-mailing complétaient le dispositif, avec un message adapté à chaque cible.",
+        text: "Pour que chaque message soit vu par tous, j'ai créé une communauté WhatsApp réunissant toute la promotion, avec des sous-groupes dédiés aux ambassadeurs. Avant chaque événement, je mobilisais les élèves ; après, je le racontais en vidéo sur les réseaux sociaux. Les campagnes SMS et e-mailing complétaient le dispositif, avec un message adapté à chaque cible.",
         items: [
+          "Communauté WhatsApp de toute la promotion",
+          "Sous-groupes dédiés aux ambassadeurs",
           "Vidéos réseaux sociaux pour chaque événement",
           "Campagnes SMS ciblées",
           "E-mailing avec segmentation des cibles",
