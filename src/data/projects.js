@@ -21,8 +21,8 @@ const projects = [
     role: "Chargée de communication et événementiel",
     color: "orange",
     intro:
-      "J'ai piloté la communication et l'événementiel de SKALE sur ses deux sites, à Antony et à Orléans.",
-    missions: ["Communication", "Événementiel", "Réseaux sociaux"],
+      "J'ai piloté la communication et l'événementiel de SKALE sur ses deux sites, à Antony et à Orléans, avec des campagnes SMS et e-mailing ciblées : pour chaque envoi, une segmentation de l'audience afin d'adresser le bon message aux bonnes personnes.",
+    missions: ["Communication", "Événementiel", "Réseaux sociaux", "Campagnes SMS", "E-mailing", "Segmentation des cibles"],
     images: [],
   },
   {
