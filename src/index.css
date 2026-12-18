@@ -20,10 +20,11 @@
   --shadow: 6px 6px 0 var(--color-text);
   --shadow-lg: 10px 10px 0 var(--color-text);
 
-  --font-display: "Bricolage Grotesque", "DM Sans", sans-serif;
-  --font-main: "DM Sans", sans-serif;
-  --font-serif: "Instrument Serif", Georgia, serif;
-  --font-code: "Fira Code", monospace;
+  /* Duo Fira : Fira Code pour les titres et les accents, Fira Sans pour le texte */
+  --font-display: "Fira Code", ui-monospace, monospace;
+  --font-main: "Fira Sans", system-ui, sans-serif;
+  --font-serif: "Fira Code", ui-monospace, monospace;
+  --font-code: "Fira Code", ui-monospace, monospace;
 
   font-family: var(--font-main);
   color: var(--color-text);
@@ -280,7 +281,7 @@ button {
   margin-top: 8px;
   padding: 0 0.2em 0.04em;
   font-family: var(--font-serif);
-  font-style: italic;
+  font-style: normal;
   font-weight: 400;
   letter-spacing: -0.02em;
   color: var(--color-white);
@@ -499,8 +500,8 @@ button {
 h1 em,
 h2 em {
   font-family: var(--font-serif);
-  font-weight: 400;
-  font-style: italic;
+  font-weight: 500;
+  font-style: normal;
   letter-spacing: -0.02em;
 }
 

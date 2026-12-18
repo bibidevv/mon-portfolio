@@ -31,11 +31,11 @@ const projects = [
     name: "Souk Sonore",
     subtitle: "Trois cultures, un voyage.",
     period: "2026",
-    role: "Projet web · conception & développement",
+    role: "Projet web fullstack · conception & développement",
     color: "orange",
     intro:
       "Le site d'un festival de musiques, de l'identité visuelle jusqu'au code. J'ai conçu la charte, maquetté chaque page sur Figma, modélisé la base de données puis développé le site final.",
-    missions: ["Charte graphique", "Maquettes Figma", "Base de données", "Développement"],
+    missions: ["Charte graphique", "Maquettes Figma", "Base de données", "Développement fullstack"],
     tools: ["Figma", "React", "Tailwind CSS", "SQL"],
     images: img("souk-sonore"),
   },
@@ -45,12 +45,12 @@ const projects = [
     name: "Shadee",
     subtitle: "Ton assistant makeup sur-mesure.",
     period: "2026",
-    role: "Projet web · UX/UI & base de données",
+    role: "Projet web fullstack · conception & développement",
     color: "pink",
     intro:
-      "Une plateforme qui aide chacune à trouver le maquillage fait pour elle. Du moodboard à la maquette responsive, en passant par la structure des données.",
-    missions: ["Moodboard", "Charte graphique", "Maquettes desktop & mobile", "Base de données"],
-    tools: ["Figma", "SQL"],
+      "Une application web fullstack qui aide chacune à trouver le maquillage fait pour elle selon sa carnation, son type de peau et son sous-ton. J'ai tout pris en main : moodboard, charte, maquettes responsive, modélisation de la base de données (MCD, MLD, MPD) et développement.",
+    missions: ["Moodboard", "Charte graphique", "Maquettes desktop & mobile", "Base de données", "Développement fullstack"],
+    tools: ["Figma", "MySQL"],
     images: img("shadee"),
   },
   {
@@ -97,7 +97,7 @@ const projects = [
     color: "orange",
     intro:
       "Entre contenus sociaux et supports pour les clients : j'ai fait grandir la présence de la marque sur Instagram et conçu des visuels sur-mesure pour ses annonceurs.",
-    missions: ["Instagram", "Bannières clients", "Infographies"],
+    missions: ["Instagram", "Bannières clients", "Infographies clients", "Fiches de poste"],
     stats: [{ value: "+200", label: "abonné·es sur Instagram" }],
     images: img("annonces-medicales"),
   },
@@ -169,12 +169,26 @@ const projects = [
     intro: "Les visuels de ce projet arrivent très bientôt.",
     images: [],
   },
+  {
+    slug: "casa-di-milia",
+    section: "freelance",
+    name: "Casa di Milia",
+    role: "Prochainement",
+    color: "pink",
+    upcoming: true,
+    images: [],
+  },
 ];
 
 export const getProject = (section, slug) =>
-  projects.find((project) => project.section === section && project.slug === slug);
+  projects.find(
+    (project) => project.section === section && project.slug === slug && !project.upcoming,
+  );
 
-export const getProjectsBySection = (section) =>
-  projects.filter((project) => project.section === section);
+/* Projets d'une section (les projets « prochainement » n'ont pas encore de page) */
+export const getProjectsBySection = (section, { withUpcoming = false } = {}) =>
+  projects.filter(
+    (project) => project.section === section && (withUpcoming || !project.upcoming),
+  );
 
 export default projects;

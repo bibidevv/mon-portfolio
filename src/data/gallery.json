@@ -79,56 +79,35 @@
    "w": 708,
    "h": 588,
    "caption": "Modèle logique de données"
+  },
+  {
+   "src": "/projets/shadee/07.webp",
+   "w": 880,
+   "h": 528,
+   "caption": "Modèle physique de données"
   }
  ],
  "team-reussite": [
   {
    "src": "/projets/team-reussite/01.webp",
-   "w": 496,
-   "h": 740,
-   "caption": "Plaquette : couverture"
-  },
-  {
-   "src": "/projets/team-reussite/02.webp",
-   "w": 516,
-   "h": 732,
-   "caption": "Plaquette : l'accompagnement"
+   "w": 1052,
+   "h": 1515,
+   "caption": "Plaquette complète : 4 pages au lieu de 19",
+   "shape": "poster"
   },
   {
    "src": "/projets/team-reussite/03.webp",
-   "w": 504,
-   "h": 724,
-   "caption": "Plaquette : partenaires et chiffres clés"
-  },
-  {
-   "src": "/projets/team-reussite/04.webp",
-   "w": 504,
-   "h": 724,
-   "caption": "Plaquette : contacts"
-  },
-  {
-   "src": "/projets/team-reussite/05.webp",
-   "w": 444,
-   "h": 688,
-   "caption": "Site v2 : événements à venir"
-  },
-  {
-   "src": "/projets/team-reussite/06.webp",
-   "w": 500,
-   "h": 524,
-   "caption": "Site v2 : Team Réussite dans les médias"
-  },
-  {
-   "src": "/projets/team-reussite/07.webp",
-   "w": 1341,
-   "h": 1400,
-   "caption": "Maquette du site v2"
-  },
-  {
-   "src": "/projets/team-reussite/08.webp",
    "w": 218,
    "h": 1400,
-   "caption": "Newsletter Team Réussite · 60 % d'ouverture"
+   "caption": "Newsletter Team Réussite · 60 % d'ouverture",
+   "shape": "column"
+  },
+  {
+   "src": "/projets/team-reussite/02.webp",
+   "w": 2400,
+   "h": 1551,
+   "caption": "Maquette complète du site v2 : les 8 pages",
+   "shape": "showcase"
   }
  ],
  "ime": [
@@ -252,13 +231,13 @@
    "src": "/projets/annonces-medicales/09.webp",
    "w": 496,
    "h": 1124,
-   "caption": "Fiche de poste"
+   "caption": "Infographie pour un client"
   },
   {
    "src": "/projets/annonces-medicales/10.webp",
    "w": 527,
    "h": 1400,
-   "caption": "Infographie"
+   "caption": "Fiche de poste"
   }
  ],
  "la-black-en-rose": [

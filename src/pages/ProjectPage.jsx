@@ -11,6 +11,7 @@ import "./ProjectPage.css";
 
 /* Taille de la tuile selon le format de l'image */
 function tileShape(image, index) {
+  if (image.shape) return image.shape;
   const ratio = image.w / image.h;
   if (index === 0 && ratio > 0.45) return "feature";
   if (ratio >= 2.4) return "banner";

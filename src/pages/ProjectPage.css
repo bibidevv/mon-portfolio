@@ -489,6 +489,10 @@
 .bento-square { grid-column: span 2; grid-row: span 3; }
 .bento-portrait { grid-column: span 2; grid-row: span 4; }
 .bento-tall { grid-column: span 2; grid-row: span 5; }
+/* Grande planche (maquette complète d'un site) */
+.bento-showcase { grid-column: 1 / -1; grid-row: span 6; }
+.bento-poster { grid-column: span 4; grid-row: span 6; }
+.bento-column { grid-column: span 2; grid-row: span 6; }
 
 /* Couleur de fond qui alterne d'une tuile à l'autre */
 .bento-item:nth-child(4n + 2) { --tile: var(--color-background); }
@@ -614,6 +618,8 @@
   .bento-banner { grid-column: span 4; }
   .bento-feature,
   .bento-wide { grid-column: span 4; }
+  .bento-poster { grid-column: span 3; }
+  .bento-column { grid-column: span 1; }
 }
 
 @media (max-width: 640px) {
@@ -633,6 +639,9 @@
   .bento-banner { grid-column: span 2; }
 
   .bento-banner { grid-row: span 1; }
+  .bento-showcase { grid-row: span 3; }
+  .bento-poster,
+  .bento-column { grid-column: span 2; grid-row: span 5; }
   .bento-wide { grid-row: span 2; }
 
   .bento-button {
