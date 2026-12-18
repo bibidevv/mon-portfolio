@@ -2,7 +2,6 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import Navbar from "../components/navbar";
-import CustomCursor from "../components/customCursor";
 import Footer from "../components/Footer";
 import NotFound from "./NotFound";
 import useReveal from "../hooks/useReveal";
@@ -68,7 +67,6 @@ function ProjectContent({ project, section }) {
 
   return (
     <div className="app-container">
-      <CustomCursor />
       <Navbar />
 
       <main ref={mainRef} className={`project project-${project.color}`}>

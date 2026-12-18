@@ -1,7 +1,6 @@
 
 import { Link } from "react-router-dom";
 import Navbar from "../components/navbar";
-import CustomCursor from "../components/customCursor";
 import Footer from "../components/Footer";
 import useReveal from "../hooks/useReveal";
 import "./Experiences.css";
@@ -67,7 +66,6 @@ function Experiences() {
 
   return (
     <div className="app-container">
-      <CustomCursor />
       <Navbar />
 
       <main ref={mainRef}>

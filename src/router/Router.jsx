@@ -9,11 +9,15 @@ import NotFound from "../pages/NotFound";
 import ProjectPage from "../pages/ProjectPage";
 import ScrollToTop from "./ScrollToTop";
 import PageTransition from "./PageTransition";
+import CustomCursor from "../components/customCursor";
+import BackToTop from "../components/BackToTop";
 
 function Router() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <CustomCursor />
+      <BackToTop />
       <PageTransition>
         <Routes>
           <Route path="/" element={<Home />} />

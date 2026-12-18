@@ -1,7 +1,6 @@
 
 import { Link } from "react-router-dom";
 import Navbar from "../components/navbar";
-import CustomCursor from "../components/customCursor";
 import Footer from "../components/Footer";
 import "./NotFound.css";
 
@@ -10,7 +9,6 @@ import "./NotFound.css";
 function NotFound() {
   return (
     <div className="app-container">
-      <CustomCursor />
       <Navbar />
 
       <main className="soon">
