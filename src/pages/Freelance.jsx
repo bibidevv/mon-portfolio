@@ -35,7 +35,7 @@ function Freelance() {
         {/* INTRODUCTION */}
         <section className="freelance-intro">
           <div className="freelance-intro-container">
-            <p className="freelance-label">MON UNIVERS FREELANCE</p>
+            <p className="freelance-label">BISUALS · MON AUTO-ENTREPRISE</p>
 
             <h1 className="freelance-title">
               Votre com',
@@ -44,9 +44,10 @@ function Freelance() {
             </h1>
 
             <p className="freelance-description">
-              Marques, associations, entrepreneur·es : je conçois une
-              communication qui vous ressemble et qui sert vos objectifs, de
-              la stratégie jusqu'au dernier pixel.
+              J'ai créé <strong>Bisuals</strong>, mon auto-entreprise, pour
+              accompagner marques, associations et entrepreneur·es. Je conçois
+              une communication qui vous ressemble et qui sert vos objectifs,
+              de la stratégie jusqu'au dernier pixel.
             </p>
 
             <a href="#contact" className="freelance-button">

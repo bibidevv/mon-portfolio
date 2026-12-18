@@ -1,6 +1,6 @@
 
 import "./Hero.css";
-import animoji from "../assets/images/animoji.png";
+import animoji from "../assets/images/animoji.webp";
 
 function Hero() {
   return (
