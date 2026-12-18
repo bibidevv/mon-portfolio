@@ -1,0 +1,53 @@
+/* ==============================
+   TRANSITION ENTRE LES PAGES
+============================== */
+
+.page-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: grid;
+  place-items: center;
+  background: var(--curtain);
+  border-bottom: 4px solid var(--color-text);
+  pointer-events: none;
+  animation: curtainUp 0.75s cubic-bezier(0.76, 0, 0.24, 1) 0.15s both;
+}
+
+.page-curtain span {
+  font-family: var(--font-display);
+  font-size: clamp(80px, 14vw, 180px);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  color: var(--color-text);
+  animation: curtainLogo 0.6s cubic-bezier(.2,.8,.2,1) both;
+}
+
+.page-content {
+  animation: pageIn 0.8s cubic-bezier(.2,.8,.2,1) 0.35s both;
+}
+
+@keyframes curtainUp {
+  from { transform: translateY(0); }
+  to { transform: translateY(-105%); }
+}
+
+@keyframes curtainLogo {
+  from { opacity: 0; transform: scale(0.6) rotate(-12deg); }
+  to { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-curtain {
+    display: none;
+  }
+
+  .page-content {
+    animation: none;
+  }
+}

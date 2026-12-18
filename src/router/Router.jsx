@@ -7,19 +7,22 @@ import Freelance from "../pages/Freelance";
 import NotFound from "../pages/NotFound";
 import ProjectPage from "../pages/ProjectPage";
 import ScrollToTop from "./ScrollToTop";
+import PageTransition from "./PageTransition";
 
 function Router() {
   return (
     <BrowserRouter>
       <ScrollToTop />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/experiences" element={<Experiences />} />
-        <Route path="/freelance" element={<Freelance />} />
-        <Route path="/experiences/:slug" element={<ProjectPage section="experiences" />} />
-        <Route path="/freelance/:slug" element={<ProjectPage section="freelance" />} />
-        <Route path="*" element={<NotFound />} />
-      </Routes>
+      <PageTransition>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/experiences" element={<Experiences />} />
+          <Route path="/freelance" element={<Freelance />} />
+          <Route path="/experiences/:slug" element={<ProjectPage section="experiences" />} />
+          <Route path="/freelance/:slug" element={<ProjectPage section="freelance" />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </PageTransition>
     </BrowserRouter>
   );
 }

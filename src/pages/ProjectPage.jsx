@@ -6,8 +6,20 @@ import CustomCursor from "../components/customCursor";
 import Footer from "../components/Footer";
 import NotFound from "./NotFound";
 import useReveal from "../hooks/useReveal";
+import CountUp from "../components/CountUp";
 import { getProject, getProjectsBySection } from "../data/projects";
 import "./ProjectPage.css";
+
+/* Taille de la tuile selon le format de l'image */
+function tileShape(image, index) {
+  const ratio = image.w / image.h;
+  if (index === 0 && ratio > 0.45) return "feature";
+  if (ratio >= 2.4) return "banner";
+  if (ratio >= 1.25) return "wide";
+  if (ratio >= 0.8) return "square";
+  if (ratio >= 0.42) return "portrait";
+  return "tall";
+}
 
 const backLinks = {
   experiences: { to: "/experiences", label: "Retour au parcours" },
@@ -85,11 +97,15 @@ function ProjectContent({ project, section }) {
 
             {project.missions && (
               <ul className="project-tags" aria-label="Missions">
-                {project.missions.map((mission) => (
-                  <li key={mission}>{mission}</li>
+                {project.missions.map((mission, index) => (
+                  <li key={mission} style={{ "--i": index }}>{mission}</li>
                 ))}
-                {project.tools?.map((tool) => (
-                  <li key={tool} className="project-tool">
+                {project.tools?.map((tool, index) => (
+                  <li
+                    key={tool}
+                    className="project-tool"
+                    style={{ "--i": project.missions.length + index }}
+                  >
                     {tool}
                   </li>
                 ))}
@@ -103,7 +119,7 @@ function ProjectContent({ project, section }) {
           <section className="project-stats">
             {project.stats.map((stat) => (
               <div className="project-stat reveal-item" key={stat.label}>
-                <span>{stat.value}</span>
+                <CountUp value={stat.value} />
                 <p>{stat.label}</p>
               </div>
             ))}
@@ -121,17 +137,26 @@ function ProjectContent({ project, section }) {
             </div>
 
             {images.length > 0 ? (
-              <div className="project-gallery">
+              <div className="bento">
                 {images.map((image, index) => (
-                  <figure className="project-figure reveal-item" key={image.src}>
+                  <figure
+                    className={`bento-item bento-${tileShape(image, index)} reveal-item`}
+                    style={{ "--delay": `${(index % 4) * 0.08}s` }}
+                    key={image.src}
+                  >
                     <button
                       type="button"
-                      className="project-zoom"
+                      className="bento-button"
                       onClick={() => setOpenIndex(index)}
                       aria-label={`Agrandir : ${image.caption}`}
                     >
-                      <img src={image.src} alt={image.caption} loading="lazy" />
-                      <span className="project-zoom-icon" aria-hidden="true">＋</span>
+                      <img
+                        src={image.src}
+                        alt={image.caption}
+                        width={image.w}
+                        height={image.h}
+                        loading="lazy"
+                      />
                     </button>
                     <figcaption>
                       <span>{String(index + 1).padStart(2, "0")}</span>

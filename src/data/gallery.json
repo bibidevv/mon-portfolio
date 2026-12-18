@@ -1,0 +1,468 @@
+{
+ "souk-sonore": [
+  {
+   "src": "/projets/souk-sonore/01.webp",
+   "w": 1324,
+   "h": 760,
+   "caption": "Page d'accueil du site final"
+  },
+  {
+   "src": "/projets/souk-sonore/02.webp",
+   "w": 1324,
+   "h": 764,
+   "caption": "Page « Les artistes »"
+  },
+  {
+   "src": "/projets/souk-sonore/03.webp",
+   "w": 991,
+   "h": 1400,
+   "caption": "Flyer de la programmation du festival"
+  },
+  {
+   "src": "/projets/souk-sonore/04.webp",
+   "w": 812,
+   "h": 1400,
+   "caption": "Charte graphique : palette, typographies et logo"
+  },
+  {
+   "src": "/projets/souk-sonore/05.webp",
+   "w": 1086,
+   "h": 1400,
+   "caption": "Maquette Figma : accueil et artistes"
+  },
+  {
+   "src": "/projets/souk-sonore/06.webp",
+   "w": 1076,
+   "h": 1400,
+   "caption": "Maquettes Figma : billetterie et contact"
+  },
+  {
+   "src": "/projets/souk-sonore/07.webp",
+   "w": 632,
+   "h": 1400,
+   "caption": "Modèles de données (MCD, MLD, MPD)"
+  }
+ ],
+ "shadee": [
+  {
+   "src": "/projets/shadee/01.webp",
+   "w": 796,
+   "h": 1252,
+   "caption": "Maquette de la page d'accueil, desktop"
+  },
+  {
+   "src": "/projets/shadee/02.webp",
+   "w": 296,
+   "h": 1244,
+   "caption": "Version mobile"
+  },
+  {
+   "src": "/projets/shadee/03.webp",
+   "w": 1360,
+   "h": 784,
+   "caption": "Moodboard"
+  },
+  {
+   "src": "/projets/shadee/04.webp",
+   "w": 1352,
+   "h": 844,
+   "caption": "Styleguide"
+  },
+  {
+   "src": "/projets/shadee/05.webp",
+   "w": 556,
+   "h": 512,
+   "caption": "Modèle conceptuel de données"
+  },
+  {
+   "src": "/projets/shadee/06.webp",
+   "w": 708,
+   "h": 588,
+   "caption": "Modèle logique de données"
+  }
+ ],
+ "team-reussite": [
+  {
+   "src": "/projets/team-reussite/01.webp",
+   "w": 496,
+   "h": 740,
+   "caption": "Plaquette : couverture"
+  },
+  {
+   "src": "/projets/team-reussite/02.webp",
+   "w": 516,
+   "h": 732,
+   "caption": "Plaquette : l'accompagnement"
+  },
+  {
+   "src": "/projets/team-reussite/03.webp",
+   "w": 504,
+   "h": 724,
+   "caption": "Plaquette : partenaires et chiffres clés"
+  },
+  {
+   "src": "/projets/team-reussite/04.webp",
+   "w": 504,
+   "h": 724,
+   "caption": "Plaquette : contacts"
+  },
+  {
+   "src": "/projets/team-reussite/05.webp",
+   "w": 444,
+   "h": 688,
+   "caption": "Site v2 : événements à venir"
+  },
+  {
+   "src": "/projets/team-reussite/06.webp",
+   "w": 500,
+   "h": 524,
+   "caption": "Site v2 : Team Réussite dans les médias"
+  },
+  {
+   "src": "/projets/team-reussite/07.webp",
+   "w": 1341,
+   "h": 1400,
+   "caption": "Maquette du site v2"
+  },
+  {
+   "src": "/projets/team-reussite/08.webp",
+   "w": 218,
+   "h": 1400,
+   "caption": "Newsletter Team Réussite · 60 % d'ouverture"
+  }
+ ],
+ "ime": [
+  {
+   "src": "/projets/ime/01.webp",
+   "w": 488,
+   "h": 252,
+   "caption": "Logo principal"
+  },
+  {
+   "src": "/projets/ime/02.webp",
+   "w": 992,
+   "h": 460,
+   "caption": "Typographies"
+  },
+  {
+   "src": "/projets/ime/03.webp",
+   "w": 540,
+   "h": 760,
+   "caption": "Invitation événement"
+  },
+  {
+   "src": "/projets/ime/04.webp",
+   "w": 600,
+   "h": 736,
+   "caption": "Spring Apéro"
+  },
+  {
+   "src": "/projets/ime/05.webp",
+   "w": 716,
+   "h": 416,
+   "caption": "Appel à candidatures"
+  },
+  {
+   "src": "/projets/ime/06.webp",
+   "w": 524,
+   "h": 1044,
+   "caption": "Invitation événement"
+  },
+  {
+   "src": "/projets/ime/07.webp",
+   "w": 516,
+   "h": 776,
+   "caption": "Post LinkedIn"
+  },
+  {
+   "src": "/projets/ime/08.webp",
+   "w": 724,
+   "h": 704,
+   "caption": "Posts LinkedIn"
+  },
+  {
+   "src": "/projets/ime/09.webp",
+   "w": 360,
+   "h": 704,
+   "caption": "Post LinkedIn"
+  },
+  {
+   "src": "/projets/ime/10.webp",
+   "w": 1356,
+   "h": 388,
+   "caption": "Bannière du site web"
+  },
+  {
+   "src": "/projets/ime/11.webp",
+   "w": 202,
+   "h": 1400,
+   "caption": "Newsletter IME · 46,9 % d'ouverture"
+  }
+ ],
+ "annonces-medicales": [
+  {
+   "src": "/projets/annonces-medicales/01.webp",
+   "w": 272,
+   "h": 528,
+   "caption": "Post Instagram"
+  },
+  {
+   "src": "/projets/annonces-medicales/02.webp",
+   "w": 616,
+   "h": 1212,
+   "caption": "Feed Instagram"
+  },
+  {
+   "src": "/projets/annonces-medicales/03.webp",
+   "w": 272,
+   "h": 524,
+   "caption": "Post Instagram"
+  },
+  {
+   "src": "/projets/annonces-medicales/04.webp",
+   "w": 272,
+   "h": 528,
+   "caption": "Post Instagram"
+  },
+  {
+   "src": "/projets/annonces-medicales/05.webp",
+   "w": 1254,
+   "h": 150,
+   "caption": "Bannière client"
+  },
+  {
+   "src": "/projets/annonces-medicales/06.webp",
+   "w": 1254,
+   "h": 154,
+   "caption": "Bannière client"
+  },
+  {
+   "src": "/projets/annonces-medicales/07.webp",
+   "w": 1254,
+   "h": 147,
+   "caption": "Bannière client"
+  },
+  {
+   "src": "/projets/annonces-medicales/08.webp",
+   "w": 1254,
+   "h": 150,
+   "caption": "Bannière client"
+  },
+  {
+   "src": "/projets/annonces-medicales/09.webp",
+   "w": 496,
+   "h": 1124,
+   "caption": "Fiche de poste"
+  },
+  {
+   "src": "/projets/annonces-medicales/10.webp",
+   "w": 527,
+   "h": 1400,
+   "caption": "Infographie"
+  }
+ ],
+ "la-black-en-rose": [
+  {
+   "src": "/projets/la-black-en-rose/01.webp",
+   "w": 396,
+   "h": 776,
+   "caption": "Post Instagram"
+  },
+  {
+   "src": "/projets/la-black-en-rose/02.webp",
+   "w": 396,
+   "h": 776,
+   "caption": "Post Instagram"
+  },
+  {
+   "src": "/projets/la-black-en-rose/03.webp",
+   "w": 1000,
+   "h": 772,
+   "caption": "Posts Instagram"
+  },
+  {
+   "src": "/projets/la-black-en-rose/04.webp",
+   "w": 855,
+   "h": 1400,
+   "caption": "Sélection de posts"
+  },
+  {
+   "src": "/projets/la-black-en-rose/05.webp",
+   "w": 991,
+   "h": 1400,
+   "caption": "Sélection de posts"
+  }
+ ],
+ "douceurs-teranga": [
+  {
+   "src": "/projets/douceurs-teranga/01.webp",
+   "w": 360,
+   "h": 704,
+   "caption": "Profil Instagram"
+  },
+  {
+   "src": "/projets/douceurs-teranga/02.webp",
+   "w": 360,
+   "h": 704,
+   "caption": "Feed"
+  },
+  {
+   "src": "/projets/douceurs-teranga/03.webp",
+   "w": 360,
+   "h": 704,
+   "caption": "Feed"
+  },
+  {
+   "src": "/projets/douceurs-teranga/04.webp",
+   "w": 360,
+   "h": 704,
+   "caption": "Profil"
+  },
+  {
+   "src": "/projets/douceurs-teranga/05.webp",
+   "w": 360,
+   "h": 704,
+   "caption": "Feed"
+  },
+  {
+   "src": "/projets/douceurs-teranga/06.webp",
+   "w": 968,
+   "h": 1264,
+   "caption": "Flyers ventes flash"
+  },
+  {
+   "src": "/projets/douceurs-teranga/07.webp",
+   "w": 577,
+   "h": 1400,
+   "caption": "Nouvelle charte, simplifiée"
+  },
+  {
+   "src": "/projets/douceurs-teranga/08.webp",
+   "w": 577,
+   "h": 1400,
+   "caption": "Ancienne charte : trop de polices"
+  },
+  {
+   "src": "/projets/douceurs-teranga/09.webp",
+   "w": 680,
+   "h": 956,
+   "caption": "Menu : avant"
+  },
+  {
+   "src": "/projets/douceurs-teranga/10.webp",
+   "w": 672,
+   "h": 953,
+   "caption": "Menu : après"
+  }
+ ],
+ "mariage": [
+  {
+   "src": "/projets/mariage/01.webp",
+   "w": 644,
+   "h": 919,
+   "caption": "Affiche animation culinaire"
+  },
+  {
+   "src": "/projets/mariage/02.webp",
+   "w": 685,
+   "h": 956,
+   "caption": "Affiche animation culinaire"
+  },
+  {
+   "src": "/projets/mariage/03.webp",
+   "w": 644,
+   "h": 920,
+   "caption": "Affiche animation culinaire"
+  },
+  {
+   "src": "/projets/mariage/04.webp",
+   "w": 707,
+   "h": 933,
+   "caption": "Buffet des desserts"
+  },
+  {
+   "src": "/projets/mariage/05.webp",
+   "w": 705,
+   "h": 939,
+   "caption": "Menu cocktail"
+  },
+  {
+   "src": "/projets/mariage/06.webp",
+   "w": 974,
+   "h": 1400,
+   "caption": "Leaflet plat du jour"
+  },
+  {
+   "src": "/projets/mariage/07.webp",
+   "w": 432,
+   "h": 616,
+   "caption": "Animation « Afrothèque »"
+  },
+  {
+   "src": "/projets/mariage/08.webp",
+   "w": 436,
+   "h": 616,
+   "caption": "Livre d'or audio"
+  },
+  {
+   "src": "/projets/mariage/09.webp",
+   "w": 432,
+   "h": 620,
+   "caption": "Puzzle des mariés"
+  },
+  {
+   "src": "/projets/mariage/10.webp",
+   "w": 436,
+   "h": 624,
+   "caption": "Photobooth & livre d'or"
+  },
+  {
+   "src": "/projets/mariage/11.webp",
+   "w": 432,
+   "h": 616,
+   "caption": "Let's dance !"
+  },
+  {
+   "src": "/projets/mariage/12.webp",
+   "w": 432,
+   "h": 612,
+   "caption": "Voyage de noces"
+  },
+  {
+   "src": "/projets/mariage/13.webp",
+   "w": 944,
+   "h": 1108,
+   "caption": "Quiz centre de table"
+  },
+  {
+   "src": "/projets/mariage/14.webp",
+   "w": 616,
+   "h": 392,
+   "caption": "Étiquette boisson"
+  },
+  {
+   "src": "/projets/mariage/15.webp",
+   "w": 616,
+   "h": 392,
+   "caption": "Étiquette boisson"
+  },
+  {
+   "src": "/projets/mariage/16.webp",
+   "w": 612,
+   "h": 388,
+   "caption": "Étiquette boisson"
+  },
+  {
+   "src": "/projets/mariage/17.webp",
+   "w": 828,
+   "h": 588,
+   "caption": "Étiquettes « song request »"
+  },
+  {
+   "src": "/projets/mariage/18.webp",
+   "w": 832,
+   "h": 1180,
+   "caption": "Étiquettes cadeaux"
+  }
+ ]
+}

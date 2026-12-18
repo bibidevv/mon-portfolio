@@ -1,15 +1,14 @@
 /*
   Toutes mes réalisations.
   - section : "experiences" ou "freelance" (définit l'adresse de la page)
-  - images : fichiers rangés dans public/projets/<slug>/
+  - images : fichiers rangés dans public/projets/<slug>/, listés dans gallery.json
   - un projet sans images affiche un bloc « visuels à venir »
 */
 
-const img = (slug, count, captions) =>
-  captions.slice(0, count).map((caption, index) => ({
-    src: `/projets/${slug}/${String(index + 1).padStart(2, "0")}.webp`,
-    caption,
-  }));
+import gallery from "./gallery.json";
+
+/* Les visuels de chaque projet (fichier, dimensions, légende) sont dans gallery.json */
+const img = (slug) => gallery[slug] ?? [];
 
 const projects = [
   /* ========== EXPÉRIENCES ========== */
@@ -38,14 +37,7 @@ const projects = [
       "Le site d'un festival de musiques, de l'identité visuelle jusqu'au code. J'ai conçu la charte, maquetté chaque page sur Figma, modélisé la base de données puis développé le site final.",
     missions: ["Charte graphique", "Maquettes Figma", "Base de données", "Développement"],
     tools: ["Figma", "React", "Tailwind CSS", "SQL"],
-    images: img("souk-sonore", 6, [
-      "Aperçu du site final, développé en React, Tailwind CSS et SQL",
-      "Charte graphique : palette, typographies et logo",
-      "Maquette Figma du site",
-      "Maquettes de la billetterie et de la page contact",
-      "Flyer de la programmation du festival",
-      "Modèles de données : conceptuel, logique et physique",
-    ]),
+    images: img("souk-sonore"),
   },
   {
     slug: "shadee",
@@ -59,11 +51,7 @@ const projects = [
       "Une plateforme qui aide chacune à trouver le maquillage fait pour elle. Du moodboard à la maquette responsive, en passant par la structure des données.",
     missions: ["Moodboard", "Charte graphique", "Maquettes desktop & mobile", "Base de données"],
     tools: ["Figma", "SQL"],
-    images: img("shadee", 3, [
-      "Moodboard, charte graphique et styleguide",
-      "Maquette de la page d'accueil, version desktop et mobile",
-      "Modèles de données : conceptuel, logique et physique",
-    ]),
+    images: img("shadee"),
   },
   {
     slug: "team-reussite",
@@ -80,12 +68,7 @@ const projects = [
       { value: "4 p.", label: "au lieu de 19 pour la nouvelle plaquette" },
       { value: "60 %", label: "de taux d'ouverture moyen de la newsletter" },
     ],
-    images: img("team-reussite", 4, [
-      "Refonte de la plaquette : une version synthétique de 4 pages au lieu de 19",
-      "Maquette du site Team Réussite v2",
-      "Maquette du site Team Réussite v2, pages intérieures",
-      "Newsletters IME et Team Réussite",
-    ]),
+    images: img("team-reussite"),
   },
   {
     slug: "ime",
@@ -102,13 +85,7 @@ const projects = [
       { value: "46,9 %", label: "de taux d'ouverture moyen de la newsletter" },
       { value: "+15 %", label: "d'abonné·es sur LinkedIn" },
     ],
-    images: img("ime", 5, [
-      "Définition de la charte graphique : logos, typographies, couleurs",
-      "Invitations pour les événements",
-      "Exemples de posts LinkedIn",
-      "Bannières pour le site web",
-      "Newsletters IME et Team Réussite",
-    ]),
+    images: img("ime"),
   },
   {
     slug: "annonces-medicales",
@@ -122,11 +99,7 @@ const projects = [
       "Entre contenus sociaux et supports pour les clients : j'ai fait grandir la présence de la marque sur Instagram et conçu des visuels sur-mesure pour ses annonceurs.",
     missions: ["Instagram", "Bannières clients", "Infographies"],
     stats: [{ value: "+200", label: "abonné·es sur Instagram" }],
-    images: img("annonces-medicales", 3, [
-      "Feed et posts Instagram (visuels + wording)",
-      "Designs de bannières pour les clients",
-      "Infographie et fiche de poste",
-    ]),
+    images: img("annonces-medicales"),
   },
   {
     slug: "la-black-en-rose",
@@ -138,11 +111,7 @@ const projects = [
     intro:
       "Ma première expérience en communication : création et rédaction de posts Instagram pour faire vivre la ligne éditoriale du compte.",
     missions: ["Community management", "Rédaction", "Instagram"],
-    images: img("la-black-en-rose", 3, [
-      "Exemples de posts pour le compte Instagram",
-      "Exemples de posts pour le compte Instagram",
-      "Exemples de posts pour le compte Instagram",
-    ]),
+    images: img("la-black-en-rose"),
   },
 
   /* ========== FREELANCE ========== */
@@ -160,22 +129,20 @@ const projects = [
       { value: "+80K", label: "likes cumulés sur deux plateformes" },
       { value: "+600K", label: "vues cumulées sur deux plateformes" },
     ],
-    images: img("douceurs-teranga", 5, [
-      "Présence sur les réseaux sociaux",
-      "Nouvelle charte graphique, simplifiée pour plus de lisibilité",
-      "Ancienne charte graphique : trop de polices différentes",
-      "Menus : avant / après la nouvelle charte",
-      "Flyers pour les ventes flash de plats",
-    ]),
+    images: img("douceurs-teranga"),
   },
   {
     slug: "madoudinette",
     section: "freelance",
     name: "Madoudinette",
-    period: "Freelance",
-    role: "Projet freelance",
+    subtitle: "Petits pots bio et halal pour bébé",
+    period: "Depuis août 2026",
+    role: "Vidéaste : script, tournage et montage",
     color: "pink",
-    intro: "Les visuels de ce projet arrivent très bientôt.",
+    intro:
+      "Madoudinette est la première marque française de petits pots pour bébé bio et certifiés halal AVS, portée par une entrepreneuse. Je réalise ses vidéos de A à Z, du script au montage, avec en temps fort sa campagne de crowdfunding.",
+    missions: ["Écriture de scripts", "Tournage", "Montage", "Campagne crowdfunding"],
+    stats: [{ value: "+5K", label: "abonné·es gagnés depuis août" }],
     images: [],
   },
   {
@@ -189,21 +156,13 @@ const projects = [
     intro:
       "Toute la papeterie d'un mariage, pensée comme un univers : affiches, menus, étiquettes et animations pour faire vivre la fête du cocktail au dessert.",
     missions: ["Affiches", "Menus", "Étiquettes", "Animations"],
-    images: img("mariage", 8, [
-      "Affiches pour les animations culinaires (A4)",
-      "Affiches pour le cocktail et le buffet des desserts",
-      "Affiches pour les centres de table (A5)",
-      "Leaflet pour le plat principal à découper (A4)",
-      "Affiches pour les animations (A4)",
-      "Affiches pour l'animation quiz en centre de table",
-      "Étiquettes pour les boissons",
-      "Étiquettes pour l'animation musique et les pochons cadeaux",
-    ]),
+    images: img("mariage"),
   },
   {
     slug: "mariage-2",
     section: "freelance",
     name: "Mariage n°2",
+    subtitle: "Un mariage afro",
     period: "Freelance",
     role: "Papeterie événementielle",
     color: "yellow",
