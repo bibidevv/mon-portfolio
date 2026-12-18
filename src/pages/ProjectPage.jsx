@@ -11,6 +11,7 @@ import "./ProjectPage.css";
 
 /* Taille de la tuile selon le format de l'image */
 function tileShape(image, index) {
+  if (image.shape) return image.shape;
   const ratio = image.w / image.h;
   if (index === 0 && ratio > 0.45) return "feature";
   if (ratio >= 2.4) return "banner";
@@ -99,16 +100,32 @@ function ProjectContent({ project, section }) {
                 {project.missions.map((mission, index) => (
                   <li key={mission} style={{ "--i": index }}>{mission}</li>
                 ))}
-                {project.tools?.map((tool, index) => (
-                  <li
-                    key={tool}
-                    className="project-tool"
-                    style={{ "--i": project.missions.length + index }}
-                  >
-                    {tool}
-                  </li>
-                ))}
               </ul>
+            )}
+
+            {(project.tools || project.repo) && (
+              <div className="project-stack">
+                {project.tools && (
+                  <>
+                    <span className="project-stack-label">&gt; stack</span>
+                    <ul aria-label="Stack technique">
+                      {project.tools.map((tool, index) => (
+                        <li key={tool} style={{ "--i": index }}>{tool}</li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+                {project.repo && (
+                  <a
+                    className="project-repo"
+                    href={project.repo}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Voir le code sur GitHub <span aria-hidden="true">↗</span>
+                  </a>
+                )}
+              </div>
             )}
           </div>
         </section>

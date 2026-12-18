@@ -104,6 +104,51 @@
   background: var(--color-pink);
 }
 
+/* Carte « prochainement » : pas de lien, rayures et étoile qui tourne */
+.project-card-upcoming {
+  border-style: dashed;
+  box-shadow: none;
+}
+
+.project-card-upcoming:hover {
+  translate: none;
+  box-shadow: none;
+}
+
+.project-card-upcoming .project-card-cover {
+  background:
+    repeating-linear-gradient(-45deg, transparent 0 22px, rgba(255, 255, 255, 0.22) 22px 44px),
+    var(--color-pink);
+}
+
+.project-card-upcoming .project-card-soon span {
+  animation: soon-spin 9s linear infinite;
+}
+
+@keyframes soon-spin {
+  to { transform: rotate(360deg); }
+}
+
+.project-card-badge {
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  translate: 0 -50%;
+  padding: 6px 12px;
+  font-family: var(--font-code);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: var(--color-yellow);
+  border: var(--border);
+  border-radius: 999px;
+  rotate: 4deg;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card-upcoming .project-card-soon span { animation: none; }
+}
+
 @media (max-width: 768px) {
   .project-cards {
     grid-template-columns: 1fr;

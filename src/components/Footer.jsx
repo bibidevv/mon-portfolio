@@ -13,7 +13,7 @@ function Footer() {
         </span>
 
         <h2 className="footer-title">
-          Une idée en tête ?
+          Une idée en tête&nbsp;?
           <br />
           <em>Faisons-la exister.</em>
         </h2>
