@@ -17,20 +17,6 @@ function Experiences() {
       link: "/experiences/skale",
     },
     {
-      date: "2026",
-      company: "Souk Sonore",
-      role: "Site d'un festival de musiques : charte, maquettes, base de données et développement",
-      link: "/experiences/souk-sonore",
-      isProject: true,
-    },
-    {
-      date: "2026",
-      company: "Shadee",
-      role: "Plateforme beauté : moodboard, maquettes responsive et base de données",
-      link: "/experiences/shadee",
-      isProject: true,
-    },
-    {
       date: "SEPT. 2024 — OCT. 2025",
       company: "Team Réussite",
       role: "Responsable communication",
@@ -113,7 +99,7 @@ function Experiences() {
         <section className="career-section">
           <div className="career-container">
             <div className="career-heading reveal-item">
-              <p className="career-label">01 — PARCOURS & PROJETS</p>
+              <p className="career-label">01 — EXPÉRIENCES PROFESSIONNELLES</p>
               <h2>Mes <em>expériences</em></h2>
             </div>
 
@@ -131,9 +117,7 @@ function Experiences() {
 
                   <div className="career-content">
                     <p className="career-index">
-                      {experience.isProject
-                        ? "PROJET PERSONNEL / FORMATION"
-                        : `EXPÉRIENCE ${String(index + 1).padStart(2, "0")}`}
+                      {`EXPÉRIENCE ${String(experiences.length - index).padStart(2, "0")}`}
                     </p>
 
                     <h3>{experience.company}</h3>

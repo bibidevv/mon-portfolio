@@ -23,6 +23,7 @@ function tileShape(image, index) {
 
 const backLinks = {
   experiences: { to: "/experiences", label: "Retour au parcours" },
+  projets: { to: "/projets", label: "Retour aux projets" },
   freelance: { to: "/freelance", label: "Retour au freelance" },
 };
 

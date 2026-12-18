@@ -4,6 +4,7 @@ import "./navbar.css";
 
 const links = [
   { label: "Expériences", href: "/experiences" },
+  { label: "Projets", href: "/projets" },
   { label: "Freelance", href: "/freelance" },
 ];
 
@@ -11,7 +12,9 @@ function Navbar() {
   const location = useLocation();
 
   const activeIndex = links.findIndex(
-    (link) => link.href === location.pathname
+    (link) =>
+      location.pathname === link.href ||
+      location.pathname.startsWith(`${link.href}/`)
   );
 
   return (

@@ -1,6 +1,6 @@
 /*
   Toutes mes réalisations.
-  - section : "experiences" ou "freelance" (définit l'adresse de la page)
+  - section : "experiences", "projets" ou "freelance" (définit l'adresse de la page)
   - images : fichiers rangés dans public/projets/<slug>/, listés dans gallery.json
   - un projet sans images affiche un bloc « visuels à venir »
 */
@@ -27,7 +27,7 @@ const projects = [
   },
   {
     slug: "souk-sonore",
-    section: "experiences",
+    section: "projets",
     name: "Souk Sonore",
     subtitle: "Trois cultures, un voyage.",
     period: "2026",
@@ -41,7 +41,7 @@ const projects = [
   },
   {
     slug: "shadee",
-    section: "experiences",
+    section: "projets",
     name: "Shadee",
     subtitle: "Ton assistant makeup sur-mesure.",
     period: "2026",
