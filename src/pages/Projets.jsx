@@ -101,9 +101,11 @@ function Projets() {
 
                 <div className="webproject-body">
                   <span className="webproject-number">
-                    PROJET {String(webProjects.length + 1).padStart(2, "0")} · EN CONCEPTION
+                    PROJET {String(webProjects.length + 1).padStart(2, "0")} · APPLICATION COUPLE · EN CONCEPTION
                   </span>
-                  <h3>Application couple</h3>
+                  <h3>
+                    Duet <span className="upcoming-provisional">(nom provisoire)</span>
+                  </h3>
                   <p className="webproject-subtitle">Mieux se comprendre, à chaque phase.</p>
                   <p className="webproject-text">
                     Une application pour les couples qui s'appuie sur le cycle

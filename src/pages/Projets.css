@@ -438,3 +438,12 @@
 .webproject-upcoming .webproject-subtitle {
   color: var(--color-orange);
 }
+
+.upcoming-provisional {
+  font-family: var(--font-code);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0;
+  vertical-align: middle;
+  color: var(--color-orange);
+}
