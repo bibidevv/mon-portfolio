@@ -653,6 +653,8 @@
 .bento-column { grid-column: span 2; grid-row: span 6; }
 /* Deux affiches côte à côte, à parts égales */
 .bento-duo { grid-column: span 3; grid-row: span 6; }
+/* Bande horizontale (carrousel réseaux sociaux) */
+.bento-strip { grid-column: 1 / -1; grid-row: span 3; }
 
 /* Couleur de fond qui alterne d'une tuile à l'autre */
 .bento-item:nth-child(4n + 2) { --tile: var(--color-background); }
@@ -801,6 +803,7 @@
 
   .bento-banner { grid-row: span 1; }
   .bento-showcase { grid-row: span 3; }
+  .bento-strip { grid-row: span 1; }
   .bento-poster,
   .bento-column,
   .bento-duo { grid-column: span 2; grid-row: span 5; }
