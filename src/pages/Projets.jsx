@@ -7,7 +7,18 @@ import { getProjectsBySection } from "../data/projects";
 import "./Experiences.css";
 import "./Projets.css";
 
-const stack = ["React", "JavaScript", "Tailwind CSS", "SQL", "Figma", "Responsive design"];
+const stack = [
+  "React",
+  "JavaScript",
+  "TypeScript",
+  "Tailwind CSS",
+  "Node.js",
+  "Express",
+  "MySQL",
+  "MongoDB",
+  "Docker",
+  "Figma",
+];
 
 function Projets() {
   const mainRef = useReveal();
