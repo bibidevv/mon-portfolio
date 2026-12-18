@@ -11,7 +11,7 @@ function Experiences() {
   const experiences = [
     {
       date: "SEPT. 2026 — NOV. 2026",
-      company: "SKALE Antony & Orléans",
+      company: "SKALE Antony",
       role: "Chargée de communication et événementiel",
       link: "/experiences/skale",
     },

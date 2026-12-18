@@ -457,5 +457,21 @@
    "h": 1002,
    "caption": "Instagram @madoudinette · 36,8K abonné·es"
   }
+ ],
+ "skale": [
+  {
+   "src": "/projets/skale/01.webp",
+   "w": 1200,
+   "h": 1697,
+   "caption": "Flyer · journée d’intégration « SKALE WAR »",
+   "shape": "duo"
+  },
+  {
+   "src": "/projets/skale/02.webp",
+   "w": 1131,
+   "h": 1600,
+   "caption": "Flyer · soirée loup-garou d’Halloween",
+   "shape": "duo"
+  }
  ]
 }
