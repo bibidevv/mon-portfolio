@@ -20,11 +20,11 @@
   --shadow: 6px 6px 0 var(--color-text);
   --shadow-lg: 10px 10px 0 var(--color-text);
 
-  /* Duo Fira : Fira Code pour les titres et les accents, Fira Sans pour le texte */
-  --font-display: "Fira Code", ui-monospace, monospace;
-  --font-main: "Fira Sans", system-ui, sans-serif;
-  --font-serif: "Fira Code", ui-monospace, monospace;
-  --font-code: "Fira Code", ui-monospace, monospace;
+  /* Duo Geist : Geist pour les titres et le texte, Geist Mono pour les étiquettes */
+  --font-display: "Geist", system-ui, sans-serif;
+  --font-main: "Geist", system-ui, sans-serif;
+  --font-serif: "Geist", system-ui, sans-serif;
+  --font-code: "Geist Mono", ui-monospace, monospace;
 
   font-family: var(--font-main);
   color: var(--color-text);
@@ -500,7 +500,7 @@ button {
 h1 em,
 h2 em {
   font-family: var(--font-serif);
-  font-weight: 500;
+  font-weight: 300;
   font-style: normal;
   letter-spacing: -0.02em;
 }
