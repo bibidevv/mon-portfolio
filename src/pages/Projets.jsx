@@ -32,7 +32,7 @@ function Projets() {
         {/* INTRODUCTION */}
         <section className="projets-intro">
           <div className="projets-intro-container">
-            <p className="experiences-label">PROJETS WEB — FORMATION 2026</p>
+            <p className="experiences-label">PROJETS WEB — DU DESIGN AU CODE</p>
 
             <h1 className="projets-title">
               Côté code,
@@ -41,9 +41,9 @@ function Projets() {
             </h1>
 
             <p className="experiences-description">
-              Pendant ma formation en développement web, j'ai mené des projets
-              de bout en bout : identité visuelle, maquettes, base de données
-              et site en ligne. Là où la com' rencontre le code.
+              Ma formation en développement web m'a donné les clés pour créer
+              des sites comme ceux-ci de A à Z : identité visuelle, maquettes,
+              base de données, front et back. Là où la com' rencontre le code.
             </p>
 
             <ul className="projets-stack" aria-label="Outils">
@@ -74,7 +74,7 @@ function Projets() {
 
                   <div className="webproject-body">
                     <span className="webproject-number">
-                      PROJET {String(index + 1).padStart(2, "0")} · {project.period}
+                      {project.personal ? "PROJET PERSO" : `PROJET ${String(index + 1).padStart(2, "0")}`} · {project.period}
                     </span>
                     <h3>{project.name}</h3>
                     <p className="webproject-subtitle">{project.subtitle}</p>
@@ -110,14 +110,14 @@ function Projets() {
 
                 <div className="webproject-body">
                   <span className="webproject-number">
-                    PROJET {String(webProjects.length + 1).padStart(2, "0")} · APPLICATION COUPLE · EN CONCEPTION
+                    PROJET PERSO · APPLICATION COUPLE · EN CONCEPTION
                   </span>
                   <h3>
                     Duet <span className="upcoming-provisional">(nom provisoire)</span>
                   </h3>
                   <p className="webproject-subtitle">Mieux se comprendre, à chaque phase.</p>
                   <p className="webproject-text">
-                    Une application pour les couples qui s'appuie sur le cycle
+                    Mon projet personnel : une application pour les couples qui s'appuie sur le cycle
                     menstruel : elle aide le ou la partenaire à comprendre chaque
                     phase, à anticiper les besoins et les changements d'humeur,
                     et à savoir comment être présent·e au bon moment.
@@ -130,7 +130,7 @@ function Projets() {
                   </ul>
 
                   <span className="webproject-cta upcoming-badge">
-                    ✦ Bientôt en développement
+                    ✦ Projet perso · bientôt en développement
                   </span>
                 </div>
               </article>

@@ -57,10 +57,11 @@ const projects = [
     name: "Shadee",
     subtitle: "Ton assistant makeup sur-mesure.",
     period: "2026",
-    role: "Projet web fullstack · conception & développement",
+    role: "Projet perso · web fullstack, de la conception au développement",
+    personal: true,
     color: "pink",
     intro:
-      "Une application web fullstack qui aide chacune à trouver le maquillage fait pour elle selon sa carnation, son type de peau et son sous-ton. J'ai tout pris en main : moodboard, charte, maquettes responsive, modélisation de la base de données (MCD, MLD, MPD), puis développement du front en React et d'une API REST Node.js / Express, avec inscription et connexion sécurisées et un dashboard admin pour gérer le catalogue.",
+      "Mon projet perso : une application web fullstack qui aide chacune à trouver le maquillage fait pour elle selon sa carnation, son type de peau et son sous-ton. J'ai tout pris en main : moodboard, charte, maquettes responsive, modélisation de la base de données (MCD, MLD, MPD), puis développement du front en React et d'une API REST Node.js / Express, avec inscription et connexion sécurisées et un dashboard admin pour gérer le catalogue.",
     missions: ["Moodboard", "Charte graphique", "Maquettes desktop & mobile", "Base de données", "API REST", "Dashboard admin"],
     tools: [
       "Figma",
