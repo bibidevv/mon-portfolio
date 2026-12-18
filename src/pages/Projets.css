@@ -246,7 +246,7 @@
 .webproject-subtitle {
   margin: 6px 0 18px;
   font-family: var(--font-serif);
-  font-style: normal;
+  font-style: italic;
   font-size: 26px;
   line-height: 1.2;
   color: var(--project-shadow);

@@ -20,11 +20,10 @@
   --shadow: 6px 6px 0 var(--color-text);
   --shadow-lg: 10px 10px 0 var(--color-text);
 
-  /* Duo Geist : Geist pour les titres et le texte, Geist Mono pour les étiquettes */
-  --font-display: "Geist", system-ui, sans-serif;
-  --font-main: "Geist", system-ui, sans-serif;
-  --font-serif: "Geist", system-ui, sans-serif;
-  --font-code: "Geist Mono", ui-monospace, monospace;
+  --font-display: "Bricolage Grotesque", "DM Sans", sans-serif;
+  --font-main: "DM Sans", sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-code: "Fira Code", monospace;
 
   font-family: var(--font-main);
   color: var(--color-text);
@@ -281,7 +280,7 @@ button {
   margin-top: 8px;
   padding: 0 0.2em 0.04em;
   font-family: var(--font-serif);
-  font-style: normal;
+  font-style: italic;
   font-weight: 400;
   letter-spacing: -0.02em;
   color: var(--color-white);
@@ -500,8 +499,8 @@ button {
 h1 em,
 h2 em {
   font-family: var(--font-serif);
-  font-weight: 300;
-  font-style: normal;
+  font-weight: 400;
+  font-style: italic;
   letter-spacing: -0.02em;
 }
 
