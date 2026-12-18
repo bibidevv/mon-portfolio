@@ -1,21 +1,24 @@
 
+import { useI18n } from "../i18n";
 import "./footer.css";
 
 const EMAIL = "abissetou.tounkara@hotmail.com";
 
 function Footer() {
+  const { t } = useI18n();
+
   return (
     <footer className="footer" id="contact">
       {/* APPEL À LA PRISE DE CONTACT */}
       <div className="footer-cta">
         <span className="footer-sticker" aria-hidden="true">
-          ✦ Disponible immédiatement ✦
+          ✦ {t("Disponible immédiatement", "Available now")} ✦
         </span>
 
         <h2 className="footer-title">
-          À la recherche d'un CDI
+          {t("À la recherche d'un CDI", "Looking for a full-time role")}
           <br />
-          <em>en brand content ou communication.</em>
+          <em>{t("en brand content ou communication.", "in brand content or communications.")}</em>
         </h2>
 
         <a href={`mailto:${EMAIL}`} className="footer-email">
@@ -24,7 +27,7 @@ function Footer() {
 
         <div className="footer-actions">
           <a href={`mailto:${EMAIL}`} className="footer-button footer-button-main">
-            M'écrire un e-mail <span aria-hidden="true">↗</span>
+            {t("M'écrire un e-mail", "Email me")} <span aria-hidden="true">↗</span>
           </a>
 
           <a
@@ -33,7 +36,7 @@ function Footer() {
             rel="noreferrer"
             className="footer-button"
           >
-            Me suivre sur LinkedIn <span aria-hidden="true">↗</span>
+            {t("Me suivre sur LinkedIn", "Follow me on LinkedIn")} <span aria-hidden="true">↗</span>
           </a>
         </div>
       </div>
@@ -54,8 +57,8 @@ function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <span>© 2026 Abissétou Tounkara. Tous droits réservés.</span>
-          <span>Codé avec ♥ et beaucoup de curiosité.</span>
+          <span>© 2026 Abissétou Tounkara. {t("Tous droits réservés.", "All rights reserved.")}</span>
+          <span>{t("Codé avec ♥ et beaucoup de curiosité.", "Coded with ♥ and lots of curiosity.")}</span>
         </div>
       </div>
     </footer>

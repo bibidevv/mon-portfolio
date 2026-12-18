@@ -1,11 +1,13 @@
 
 import { Link } from "react-router-dom";
 import { getProjectsBySection } from "../data/projects";
+import { useI18n } from "../i18n";
 import "./projectCards.css";
 
 /* Grille de cartes vers les pages projets d'une section */
 function ProjectCards({ section }) {
-  const projects = getProjectsBySection(section, { withUpcoming: true });
+  const { lang, t, to } = useI18n();
+  const projects = getProjectsBySection(section, { withUpcoming: true, lang });
 
   return (
     <div className="project-cards">
@@ -21,14 +23,14 @@ function ProjectCards({ section }) {
               <div className="project-card-cover">
                 <span className="project-card-soon">
                   <span aria-hidden="true">✺</span>
-                  Prochainement
+                  {t("Prochainement", "Coming soon")}
                 </span>
               </div>
 
               <div className="project-card-body">
                 <h3>{project.name}</h3>
-                <p>Projet en cours de préparation</p>
-                <span className="project-card-badge">Bientôt</span>
+                <p>{t("Projet en cours de préparation", "Project in the works")}</p>
+                <span className="project-card-badge">{t("Bientôt", "Soon")}</span>
               </div>
             </div>
           );
@@ -36,7 +38,7 @@ function ProjectCards({ section }) {
 
         return (
           <Link
-            to={`/${section}/${project.slug}`}
+            to={to(`/${section}/${project.slug}`)}
             className={`project-card project-card-${project.color} reveal-item`}
             key={project.slug}
           >
@@ -46,7 +48,7 @@ function ProjectCards({ section }) {
               ) : (
                 <span className="project-card-soon">
                   <span aria-hidden="true">✺</span>
-                  Visuels à venir
+                  {t("Visuels à venir", "Visuals coming soon")}
                 </span>
               )}
             </div>

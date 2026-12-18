@@ -1,4 +1,3 @@
-
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Home from "../pages/Home";
@@ -9,24 +8,39 @@ import NotFound from "../pages/NotFound";
 import ProjectPage from "../pages/ProjectPage";
 import ScrollToTop from "./ScrollToTop";
 import PageTransition from "./PageTransition";
+import LangSync from "./LangSync";
 import CustomCursor from "../components/customCursor";
 import BackToTop from "../components/BackToTop";
+
+/* Les mêmes pages en français (/) et en anglais (/en) */
+const pages = [
+  { path: "", element: <Home /> },
+  { path: "/experiences", element: <Experiences /> },
+  { path: "/projets", element: <Projets /> },
+  { path: "/freelance", element: <Freelance /> },
+  { path: "/experiences/:slug", element: <ProjectPage section="experiences" /> },
+  { path: "/projets/:slug", element: <ProjectPage section="projets" /> },
+  { path: "/freelance/:slug", element: <ProjectPage section="freelance" /> },
+];
 
 function Router() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <LangSync />
       <CustomCursor />
       <BackToTop />
       <PageTransition>
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/experiences" element={<Experiences />} />
-          <Route path="/projets" element={<Projets />} />
-          <Route path="/freelance" element={<Freelance />} />
-          <Route path="/experiences/:slug" element={<ProjectPage section="experiences" />} />
-          <Route path="/projets/:slug" element={<ProjectPage section="projets" />} />
-          <Route path="/freelance/:slug" element={<ProjectPage section="freelance" />} />
+          {["", "/en"].map((prefix) =>
+            pages.map((page) => (
+              <Route
+                key={`${prefix}${page.path}`}
+                path={`${prefix}${page.path}` || "/"}
+                element={page.element}
+              />
+            )),
+          )}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </PageTransition>

@@ -3,64 +3,81 @@ import { Link } from "react-router-dom";
 import Navbar from "../components/navbar";
 import Footer from "../components/Footer";
 import useReveal from "../hooks/useReveal";
+import { useI18n } from "../i18n";
 import "./Experiences.css";
 
 function Experiences() {
   const mainRef = useReveal();
+  const { t, to } = useI18n();
 
   const experiences = [
     {
       date: "SEPT. 2026 — NOV. 2026",
       company: "SKALE Antony",
-      role: "Chargée de communication et événementiel",
-      link: "/experiences/skale",
+      role: t("Chargée de communication et événementiel", "Communications & Events Officer"),
+      link: to("/experiences/skale"),
     },
     {
       date: "SEPT. 2024 — OCT. 2025",
       company: "Team Réussite",
-      role: "Responsable communication",
-      link: "/experiences/team-reussite",
+      role: t("Responsable communication", "Head of Communications"),
+      link: to("/experiences/team-reussite"),
     },
     {
       date: "SEPT. 2024 — OCT. 2025",
       company: "IME",
-      role: "Chargée de missions communication, marketing et événementiel",
-      link: "/experiences/ime",
+      role: t(
+        "Chargée de missions communication, marketing et événementiel",
+        "Communications, Marketing & Events Officer",
+      ),
+      link: to("/experiences/ime"),
     },
     {
       date: "SEPT. 2023 — SEPT. 2024",
       company: "Annonces-médicales.com",
-      role: "Chargée de communication et développement e-business",
-      link: "/experiences/annonces-medicales",
+      role: t(
+        "Chargée de communication et développement e-business",
+        "Communications & E-business Development Officer",
+      ),
+      link: to("/experiences/annonces-medicales"),
     },
     {
-      date: "AVR. — MAI 2023",
+      date: t("AVR. — MAI 2023", "APR. — MAY 2023"),
       company: "Heracles Conseil",
-      role: "Apprentie community manager",
+      role: t("Apprentie community manager", "Community Manager Apprentice"),
     },
     {
-      date: "JUIL. — DÉC. 2021",
+      date: t("JUIL. — DÉC. 2021", "JUL. — DEC. 2021"),
       company: "La Black en Rose",
-      role: "Assistante responsable community management et rédaction",
-      link: "/experiences/la-black-en-rose",
+      role: t(
+        "Assistante responsable community management et rédaction",
+        "Assistant Community Management & Copywriting Manager",
+      ),
+      link: to("/experiences/la-black-en-rose"),
     },
   ];
 
   const formations = [
     {
       date: "2026",
-      title: "Développement web et web mobile",
-      detail: "Titre RNCP niveau 5",
+      title: t("Développement web et web mobile", "Web and Mobile Web Development"),
+      detail: t("Titre RNCP niveau 5", "French state-certified qualification (RNCP level 5)"),
     },
     {
       date: "2025",
-      title: "Master Communication digitale",
-      detail: "Spécialisation Stratégies digitales et innovations",
+      title: t("Master Communication digitale", "Master's in Digital Communication"),
+      detail: t(
+        "Spécialisation Stratégies digitales et innovations",
+        "Specialisation in Digital Strategy and Innovation",
+      ),
     },
     {
       date: "2023",
-      title: "Licence Langues étrangères appliquées",
-      detail: "Anglais / Espagnol",
+      title: t(
+        "Licence Langues étrangères appliquées",
+        "Bachelor's in Applied Foreign Languages",
+      ),
+      detail: t("Anglais / Espagnol", "English / Spanish"),
     },
   ];
 
@@ -72,23 +89,24 @@ function Experiences() {
         <section className="experiences-intro">
           <div className="experiences-intro-container">
             <p className="experiences-label">
-              MON PARCOURS — 2021 / AUJOURD'HUI
+              {t("MON PARCOURS — 2021 / AUJOURD'HUI", "MY JOURNEY — 2021 / TODAY")}
             </p>
 
             <h1 className="experiences-title">
-              Un parcours qui ne tient pas <em>en une ligne.</em>
+              {t("Un parcours qui ne tient pas", "A journey that doesn't fit")}{" "}
+              <em>{t("en une ligne.", "on one line.")}</em>
             </h1>
 
             <p className="experiences-description">
-              Des langues à la communication digitale, puis au développement
-              web : un parcours construit au fil des rencontres et des projets.
-              Chaque expérience y a ajouté une compétence, un regard, une
-              façon de faire.
+              {t(
+                "Des langues à la communication digitale, puis au développement web : un parcours construit au fil des rencontres et des projets. Chaque expérience y a ajouté une compétence, un regard, une façon de faire.",
+                "From languages to digital communication, then on to web development: a journey shaped by the people I've met and the projects I've led. Each experience added a skill, a perspective, a way of doing things.",
+              )}
             </p>
 
             <div className="experiences-scroll">
               <span className="scroll-dot"></span>
-              DÉFILER POUR DÉCOUVRIR
+              {t("DÉFILER POUR DÉCOUVRIR", "SCROLL TO DISCOVER")}
               <span>↓</span>
             </div>
           </div>
@@ -97,8 +115,12 @@ function Experiences() {
         <section className="career-section">
           <div className="career-container">
             <div className="career-heading reveal-item">
-              <p className="career-label">01 — EXPÉRIENCES PROFESSIONNELLES</p>
-              <h2>Mes <em>expériences</em></h2>
+              <p className="career-label">
+                {t("01 — EXPÉRIENCES PROFESSIONNELLES", "01 — PROFESSIONAL EXPERIENCE")}
+              </p>
+              <h2>
+                {t("Mes", "My")} <em>{t("expériences", "experience")}</em>
+              </h2>
             </div>
 
             <div className="career-timeline">
@@ -115,7 +137,7 @@ function Experiences() {
 
                   <div className="career-content">
                     <p className="career-index">
-                      {`EXPÉRIENCE ${String(experiences.length - index).padStart(2, "0")}`}
+                      {`${t("EXPÉRIENCE", "EXPERIENCE")} ${String(experiences.length - index).padStart(2, "0")}`}
                     </p>
 
                     <h3>{experience.company}</h3>
@@ -126,7 +148,7 @@ function Experiences() {
                         to={experience.link}
                         className="career-project-link"
                       >
-                        Voir mes réalisations <span>↗</span>
+                        {t("Voir mes réalisations", "See my work")} <span>↗</span>
                       </Link>
                     )}
                   </div>
@@ -139,8 +161,10 @@ function Experiences() {
         <section className="education-section">
           <div className="education-container">
             <div className="career-heading reveal-item">
-              <p className="career-label">02 — FORMATION</p>
-              <h2>Mes <em>diplômes</em></h2>
+              <p className="career-label">{t("02 — FORMATION", "02 — EDUCATION")}</p>
+              <h2>
+                {t("Mes", "My")} <em>{t("diplômes", "degrees")}</em>
+              </h2>
             </div>
 
             <div className="education-list">

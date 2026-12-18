@@ -99,6 +99,42 @@
   transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
+/* LANGUE + CONTACT */
+
+.navbar-right {
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.navbar-lang {
+  display: flex;
+  padding: 4px;
+  border: var(--border);
+  border-radius: 50px;
+  background: var(--color-white);
+  box-shadow: 3px 3px 0 var(--color-text);
+  font-family: var(--font-code);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.navbar-lang-option {
+  padding: 6px 10px;
+  border-radius: 50px;
+  color: var(--color-text);
+  transition: background 0.25s ease;
+}
+
+.navbar-lang-option.active {
+  background: var(--color-yellow);
+}
+
+.navbar-lang-option:not(.active):hover {
+  color: var(--color-pink);
+}
+
 /* CONTACT */
 
 .navbar-contact {
@@ -137,7 +173,7 @@
     grid-row: 2;
   }
 
-  .navbar-contact {
+  .navbar-right {
     grid-column: 2;
     grid-row: 1;
   }
