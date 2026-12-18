@@ -85,6 +85,44 @@ function Projets() {
                   </div>
                 </Link>
               ))}
+
+              {/* PROJET À VENIR */}
+              <article className="webproject webproject-upcoming reveal-item">
+                <div className="webproject-cover upcoming-cover" aria-hidden="true">
+                  <div className="upcoming-phone">
+                    <span className="upcoming-ring"></span>
+                    <span className="upcoming-dot upcoming-dot-1"></span>
+                    <span className="upcoming-dot upcoming-dot-2"></span>
+                    <span className="upcoming-dot upcoming-dot-3"></span>
+                    <span className="upcoming-dot upcoming-dot-4"></span>
+                    <span className="upcoming-heart">♥</span>
+                  </div>
+                </div>
+
+                <div className="webproject-body">
+                  <span className="webproject-number">
+                    PROJET {String(webProjects.length + 1).padStart(2, "0")} · EN CONCEPTION
+                  </span>
+                  <h3>Application couple</h3>
+                  <p className="webproject-subtitle">Mieux se comprendre, à chaque phase.</p>
+                  <p className="webproject-text">
+                    Une application pour les couples qui s'appuie sur le cycle
+                    menstruel : elle aide le ou la partenaire à comprendre chaque
+                    phase, à anticiper les besoins et les changements d'humeur,
+                    et à savoir comment être présent·e au bon moment.
+                  </p>
+
+                  <ul className="webproject-tools">
+                    <li>Application mobile</li>
+                    <li>UX/UI</li>
+                    <li>Développement</li>
+                  </ul>
+
+                  <span className="webproject-cta upcoming-badge">
+                    ✦ Bientôt en développement
+                  </span>
+                </div>
+              </article>
             </div>
           </div>
         </section>
