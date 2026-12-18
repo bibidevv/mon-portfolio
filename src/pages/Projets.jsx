@@ -74,7 +74,7 @@ function Projets() {
 
                   <div className="webproject-body">
                     <span className="webproject-number">
-                      PROJET {String(index + 1).padStart(2, "0")} · {project.period}
+                      {project.personal ? "PROJET PERSO" : `PROJET ${String(index + 1).padStart(2, "0")}`} · {project.period}
                     </span>
                     <h3>{project.name}</h3>
                     <p className="webproject-subtitle">{project.subtitle}</p>
