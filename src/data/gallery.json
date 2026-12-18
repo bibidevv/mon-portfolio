@@ -443,5 +443,19 @@
    "h": 1180,
    "caption": "Étiquettes cadeaux"
   }
+ ],
+ "madoudinette": [
+  {
+   "src": "/projets/madoudinette/01.webp",
+   "w": 883,
+   "h": 1400,
+   "caption": "TikTok @madoudinette · 34,8K abonné·es et 294K likes"
+  },
+  {
+   "src": "/projets/madoudinette/02.webp",
+   "w": 900,
+   "h": 1002,
+   "caption": "Instagram @madoudinette · 36,8K abonné·es"
+  }
  ]
 }

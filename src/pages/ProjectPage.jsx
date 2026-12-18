@@ -142,6 +142,32 @@ function ProjectContent({ project, section }) {
           </section>
         )}
 
+        {/* RÉCIT DU PROJET */}
+        {project.story && (
+          <section className="project-story">
+            {project.story.map((part, index) => (
+              <article
+                className="project-story-card reveal-item"
+                style={{ "--delay": `${index * 0.12}s` }}
+                key={part.label}
+              >
+                <p className="section-label">{part.label}</p>
+                <h2>
+                  {part.title}
+                  <br />
+                  <em>{part.highlight}</em>
+                </h2>
+                <p className="project-story-text">{part.text}</p>
+                <ul>
+                  {part.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </section>
+        )}
+
         {/* GALERIE */}
         <section className="project-gallery-section">
           <div className="project-container">
