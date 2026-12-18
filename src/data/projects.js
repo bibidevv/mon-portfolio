@@ -163,11 +163,13 @@ const projects = [
     name: "Madoudinette",
     subtitle: "Petits pots bio et halal pour bébé",
     period: "Depuis août 2026",
-    role: "Création de contenu vidéo & stratégie social media",
+    role: "Stratégie de communication, acquisition & création de contenu",
     color: "pink",
     intro:
-      "Madoudinette, c'est la première marque française de petits pots pour bébé bio et certifiés halal AVS, dès 6 mois. Des recettes inspirées des saveurs africaines et du monde, imaginées par une maman de cinq enfants devenue entrepreneuse. Mon rôle : créer le contenu qui fait grandir la notoriété de la marque.",
+      "Madoudinette, c'est la première marque française de petits pots pour bébé bio et certifiés halal AVS, dès 6 mois. Des recettes inspirées des saveurs africaines et du monde, imaginées par une maman de cinq enfants devenue entrepreneuse. Mon rôle : construire sa stratégie de communication, mener ses campagnes d'acquisition et créer le contenu qui fait grandir la notoriété de la marque.",
     missions: [
+      "Stratégie de communication",
+      "Campagnes d'acquisition",
       "Calendrier éditorial",
       "Fiches tournage",
       "Scripts",
@@ -186,11 +188,12 @@ const projects = [
     story: [
       {
         label: "01 — LA CAMPAGNE",
-        title: "Un crowdfunding",
+        title: "Une campagne d'acquisition",
         highlight: "qui dépasse son objectif.",
-        text: "Pour sa campagne de financement participatif sur Ulule, j'ai pris en main tout le contenu : 20 vidéos pensées pour raconter la marque et donner envie de la soutenir. Résultat : 15K € levés, soit 150 % de l'objectif.",
+        text: "Pour sa campagne de crowdfunding sur Ulule, j'ai construit la stratégie et pris en main tout le contenu : 20 vidéos pensées pour attirer de nouveaux soutiens, raconter la marque et donner envie de passer à l'action. Résultat : 15K € levés, soit 150 % de l'objectif.",
         items: [
-          "Calendrier éditorial de la campagne",
+          "Stratégie de la campagne d'acquisition",
+          "Calendrier éditorial",
           "Fiches tournage",
           "Écriture des scripts",
           "Prise de vues",
@@ -201,8 +204,9 @@ const projects = [
         label: "02 — DEPUIS",
         title: "Faire grandir la marque,",
         highlight: "vidéo après vidéo.",
-        text: "Depuis, je crée le contenu de ses propres réseaux. Je propose les thèmes et les formats, avec un cap clair : faire connaître Madoudinette au plus grand nombre.",
+        text: "Depuis, je pilote la stratégie de communication de ses réseaux et j'en crée le contenu. Je propose les thèmes, les formats et les campagnes, avec un cap clair : faire connaître Madoudinette et attirer de nouvelles familles.",
         items: [
+          "Stratégie de communication et ligne éditoriale",
           "Recettes du monde adaptées à bébé",
           "Vidéos à thème sur les aliments que bébé peut manger",
           "Coulisses de la marque et de l'aventure entrepreneuriale",
