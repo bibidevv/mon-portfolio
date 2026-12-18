@@ -1,8 +1,11 @@
 
 import "./Hero.css";
 import animoji from "../assets/images/animoji.webp";
+import { useI18n } from "../i18n";
 
 function Hero() {
+  const { t } = useI18n();
+
   return (
     <section className="hero" id="accueil">
       {/* Formes graphiques décoratives */}
@@ -19,21 +22,23 @@ function Hero() {
           <h1 className="hero-title">
             <span className="title-line-one">Hello,</span>
 
-            <span className="title-line-two">moi c'est</span>
+            <span className="title-line-two">{t("moi c'est", "I'm")}</span>
 
-            <span className="name">Abissétou !</span>
+            <span className="name">{t("Abissétou !", "Abissétou!")}</span>
           </h1>
 
-          <p className="hero-tag">Communication digitale · Création · Web</p>
+          <p className="hero-tag">
+            {t("Communication digitale · Création · Web", "Digital communication · Creative · Web")}
+          </p>
         </div>
 
         <div className="hero-image">
           <div className="hero-bubble">
-            Bienvenue, faisons connaissance ! 👋
+            {t("Bienvenue, faisons connaissance ! 👋", "Welcome, let's get to know each other! 👋")}
           </div>
 
           <div className="hero-disc">
-            <img src={animoji} alt="Mon Animoji" />
+            <img src={animoji} alt={t("Mon Animoji", "My Animoji")} />
           </div>
         </div>
 

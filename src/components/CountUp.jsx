@@ -3,9 +3,9 @@ import { useEffect, useRef, useState } from "react";
 
 /*
   Fait défiler un chiffre de 0 à sa valeur quand il apparaît à l'écran.
-  Garde le texte autour : "+80K", "46,9 %", "4 p."…
+  Garde le texte autour : "+80K", "46,9 %", "€15K", "4 p."…
 */
-const PATTERN = /^([^\d]*)([\d]+(?:,\d+)?)(.*)$/;
+const PATTERN = /^([^\d]*)([\d]+(?:[.,]\d+)?)(.*)$/;
 
 function CountUp({ value, duration = 1400 }) {
   const ref = useRef(null);
@@ -47,9 +47,11 @@ function CountUp({ value, duration = 1400 }) {
   if (!match) return <span>{value}</span>;
 
   const [, before, number, after] = match;
-  const decimals = number.includes(",") ? number.split(",")[1].length : 0;
+  // Virgule en français (46,9 %), point en anglais (46.9%)
+  const separator = number.includes(",") ? "," : ".";
+  const decimals = number.includes(separator) ? number.split(separator)[1].length : 0;
   const target = parseFloat(number.replace(",", "."));
-  const current = (target * progress).toFixed(decimals).replace(".", ",");
+  const current = (target * progress).toFixed(decimals).replace(".", separator);
 
   return (
     <span ref={ref} aria-label={value}>

@@ -1,15 +1,16 @@
-
 import { NavLink, Link, useLocation } from "react-router-dom";
+import { useI18n, switchLangPath } from "../i18n";
 import "./navbar.css";
-
-const links = [
-  { label: "Expériences", href: "/experiences" },
-  { label: "Projets", href: "/projets" },
-  { label: "Freelance", href: "/freelance" },
-];
 
 function Navbar() {
   const location = useLocation();
+  const { lang, t, to } = useI18n();
+
+  const links = [
+    { label: t("Expériences", "Experience"), href: to("/experiences") },
+    { label: t("Projets", "Projects"), href: to("/projets") },
+    { label: "Freelance", href: to("/freelance") },
+  ];
 
   const activeIndex = links.findIndex(
     (link) =>
@@ -20,7 +21,7 @@ function Navbar() {
   return (
     <header className="navbar-wrapper">
       <nav className="navbar">
-        <Link to="/" className="navbar-logo">
+        <Link to={to("/")} className="navbar-logo">
           <span className="logo-name">AT.</span>
         </Link>
 
@@ -48,10 +49,26 @@ function Navbar() {
           </div>
         </div>
 
-        <a href="#contact" className="navbar-contact">
-          <span>Contactez-moi ! </span>
-          <span>↗</span>
-        </a>
+        <div className="navbar-right">
+          <div className="navbar-lang" aria-label={t("Langue", "Language")}>
+            {["fr", "en"].map((code) => (
+              <Link
+                key={code}
+                to={switchLangPath(location.pathname, code)}
+                className={`navbar-lang-option ${lang === code ? "active" : ""}`}
+                aria-current={lang === code ? "true" : undefined}
+                lang={code}
+              >
+                {code.toUpperCase()}
+              </Link>
+            ))}
+          </div>
+
+          <a href="#contact" className="navbar-contact">
+            <span>{t("Contactez-moi !", "Get in touch!")} </span>
+            <span>↗</span>
+          </a>
+        </div>
       </nav>
     </header>
   );

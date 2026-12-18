@@ -1,11 +1,17 @@
 
 import services from "../data/services";
+import { useI18n } from "../i18n";
 import "./services.css";
 
 function Services() {
+  const { lang } = useI18n();
+
   return (
     <div className="services-grid">
-      {services.map((service, index) => (
+      {services.map((item, index) => {
+        const service = lang === "en" ? { ...item, ...item.en } : item;
+
+        return (
         <article
           className={`service-card service-${service.color} reveal-item`}
           key={service.title}
@@ -22,7 +28,8 @@ function Services() {
           <h3>{service.title}</h3>
           <p>{service.text}</p>
         </article>
-      ))}
+        );
+      })}
     </div>
   );
 }

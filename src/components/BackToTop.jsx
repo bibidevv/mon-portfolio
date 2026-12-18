@@ -1,10 +1,12 @@
 
 import { useEffect, useState } from "react";
+import { useI18n } from "../i18n";
 import "./backToTop.css";
 
 /* Bouton rond qui ramène en haut, avec un anneau de progression de lecture */
 function BackToTop() {
   const [progress, setProgress] = useState(0);
+  const { t } = useI18n();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -30,7 +32,7 @@ function BackToTop() {
       className={`back-to-top ${visible ? "is-visible" : ""}`}
       style={{ "--progress": `${Math.round(progress * 360)}deg` }}
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-      aria-label="Revenir en haut de la page"
+      aria-label={t("Revenir en haut de la page", "Back to top")}
       tabIndex={visible ? 0 : -1}
     >
       <span aria-hidden="true">↑</span>

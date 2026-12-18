@@ -4,28 +4,49 @@ import Services from "../components/Services";
 import ProjectCards from "../components/ProjectCards";
 import Footer from "../components/Footer";
 import useReveal from "../hooks/useReveal";
+import { useI18n } from "../i18n";
 import "./Freelance.css";
 
-const steps = [
-  {
-    number: "01",
-    title: "Écouter",
-    text: "Un premier échange pour comprendre votre projet, vos enjeux, votre cible et vos contraintes. Les bonnes questions avant les bonnes réponses.",
-  },
-  {
-    number: "02",
-    title: "Imaginer",
-    text: "Une recommandation claire : stratégie, pistes créatives, planning et budget. Vous savez exactement où l'on va, et pourquoi.",
-  },
-  {
-    number: "03",
-    title: "Déployer",
-    text: "Création, mise en ligne, animation, suivi des résultats. On avance ensemble et on ajuste en cours de route.",
-  },
-];
+const steps = {
+  fr: [
+    {
+      number: "01",
+      title: "Écouter",
+      text: "Un premier échange pour comprendre votre projet, vos enjeux, votre cible et vos contraintes. Les bonnes questions avant les bonnes réponses.",
+    },
+    {
+      number: "02",
+      title: "Imaginer",
+      text: "Une recommandation claire : stratégie, pistes créatives, planning et budget. Vous savez exactement où l'on va, et pourquoi.",
+    },
+    {
+      number: "03",
+      title: "Déployer",
+      text: "Création, mise en ligne, animation, suivi des résultats. On avance ensemble et on ajuste en cours de route.",
+    },
+  ],
+  en: [
+    {
+      number: "01",
+      title: "Listen",
+      text: "A first conversation to understand your project, your challenges, your audience and your constraints. The right questions before the right answers.",
+    },
+    {
+      number: "02",
+      title: "Imagine",
+      text: "A clear recommendation: strategy, creative directions, timeline and budget. You know exactly where we're going, and why.",
+    },
+    {
+      number: "03",
+      title: "Deliver",
+      text: "Creation, launch, community management, results tracking. We move forward together and adjust along the way.",
+    },
+  ],
+};
 
 function Freelance() {
   const mainRef = useReveal();
+  const { lang, t } = useI18n();
 
   return (
     <div className="app-container">
@@ -35,29 +56,32 @@ function Freelance() {
         {/* INTRODUCTION */}
         <section className="freelance-intro">
           <div className="freelance-intro-container">
-            <p className="freelance-label">BISUALS · MON AUTO-ENTREPRISE</p>
+            <p className="freelance-label">
+              {t("BISUALS · MON AUTO-ENTREPRISE", "BISUALS · MY OWN BUSINESS")}
+            </p>
 
             <h1 className="freelance-title">
-              Votre com',
+              {t("Votre com',", "Your comms,")}
               <br />
-              <em>en mieux.</em>
+              <em>{t("en mieux.", "only better.")}</em>
             </h1>
 
             <p className="freelance-description">
-              J'ai créé <strong>Bisuals</strong>, mon auto-entreprise, pour
-              accompagner marques, associations et entrepreneur·es. Je conçois
-              une communication qui vous ressemble et qui sert vos objectifs,
-              de la stratégie jusqu'au dernier pixel.
+              {t("J'ai créé", "I founded")} <strong>Bisuals</strong>
+              {t(
+                ", mon auto-entreprise, pour accompagner marques, associations et entrepreneur·es. Je conçois une communication qui vous ressemble et qui sert vos objectifs, de la stratégie jusqu'au dernier pixel.",
+                ", my own business, to support brands, non-profits and entrepreneurs. I design communication that reflects who you are and serves your goals, from strategy down to the last pixel.",
+              )}
             </p>
 
             <a href="#contact" className="freelance-button">
-              Discutons de votre projet <span aria-hidden="true">↗</span>
+              {t("Discutons de votre projet", "Let's talk about your project")} <span aria-hidden="true">↗</span>
             </a>
           </div>
 
           <div className="freelance-badge" aria-hidden="true">
             <span>100 %</span>
-            sur-mesure
+            {t("sur-mesure", "tailor-made")}
           </div>
         </section>
 
@@ -65,11 +89,11 @@ function Freelance() {
         <section className="freelance-services">
           <div className="freelance-container">
             <div className="freelance-heading reveal-item">
-              <p className="section-label">01 — CE QUE JE PROPOSE</p>
+              <p className="section-label">{t("01 — CE QUE JE PROPOSE", "01 — WHAT I OFFER")}</p>
               <h2>
-                Ce que je fais
+                {t("Ce que je fais", "What I can do")}
                 <br />
-                <em>pour vous.</em>
+                <em>{t("pour vous.", "for you.")}</em>
               </h2>
             </div>
 
@@ -81,11 +105,13 @@ function Freelance() {
         <section className="freelance-projects">
           <div className="freelance-container">
             <div className="freelance-heading reveal-item">
-              <p className="section-label">02 — ILS M'ONT FAIT CONFIANCE</p>
+              <p className="section-label">
+                {t("02 — ILS M'ONT FAIT CONFIANCE", "02 — THEY TRUSTED ME")}
+              </p>
               <h2>
-                Mes projets
+                {t("Mes projets", "My freelance")}
                 <br />
-                <em>freelance.</em>
+                <em>{t("freelance.", "projects.")}</em>
               </h2>
             </div>
 
@@ -97,14 +123,16 @@ function Freelance() {
         <section className="freelance-method">
           <div className="freelance-container">
             <div className="freelance-heading reveal-item">
-              <p className="section-label">03 — COMMENT ON TRAVAILLE</p>
+              <p className="section-label">
+                {t("03 — COMMENT ON TRAVAILLE", "03 — HOW WE WORK")}
+              </p>
               <h2>
-                Une méthode, <em>trois temps.</em>
+                {t("Une méthode,", "One method,")} <em>{t("trois temps.", "three steps.")}</em>
               </h2>
             </div>
 
             <div className="method-list">
-              {steps.map((step) => (
+              {steps[lang].map((step) => (
                 <article className="method-step reveal-item" key={step.number}>
                   <span className="method-number">{step.number}</span>
                   <h3>{step.title}</h3>

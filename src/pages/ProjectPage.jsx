@@ -7,6 +7,7 @@ import NotFound from "./NotFound";
 import useReveal from "../hooks/useReveal";
 import CountUp from "../components/CountUp";
 import { getProject, getProjectsBySection } from "../data/projects";
+import { useI18n } from "../i18n";
 import "./ProjectPage.css";
 
 /* Taille de la tuile selon le format de l'image */
@@ -22,14 +23,15 @@ function tileShape(image, index) {
 }
 
 const backLinks = {
-  experiences: { to: "/experiences", label: "Retour au parcours" },
-  projets: { to: "/projets", label: "Retour aux projets" },
-  freelance: { to: "/freelance", label: "Retour au freelance" },
+  experiences: { to: "/experiences", fr: "Retour au parcours", en: "Back to my experience" },
+  projets: { to: "/projets", fr: "Retour aux projets", en: "Back to projects" },
+  freelance: { to: "/freelance", fr: "Retour au freelance", en: "Back to freelance" },
 };
 
 function ProjectPage({ section }) {
   const { slug } = useParams();
-  const project = getProject(section, slug);
+  const { lang } = useI18n();
+  const project = getProject(section, slug, lang);
 
   if (!project) return <NotFound />;
 
@@ -40,8 +42,9 @@ function ProjectPage({ section }) {
 function ProjectContent({ project, section }) {
   const mainRef = useReveal();
   const [openIndex, setOpenIndex] = useState(null);
+  const { lang, t, to } = useI18n();
 
-  const siblings = getProjectsBySection(section);
+  const siblings = getProjectsBySection(section, { lang });
   const position = siblings.findIndex((item) => item.slug === project.slug);
   const next = siblings[(position + 1) % siblings.length];
   const back = backLinks[section];
@@ -74,8 +77,8 @@ function ProjectContent({ project, section }) {
         {/* INTRODUCTION */}
         <section className="project-intro">
           <div className="project-intro-container">
-            <Link to={back.to} className="project-back">
-              ← {back.label}
+            <Link to={to(back.to)} className="project-back">
+              ← {back[lang]}
             </Link>
 
             <p className="project-period">{project.period}</p>
@@ -108,7 +111,7 @@ function ProjectContent({ project, section }) {
                 {project.tools && (
                   <>
                     <span className="project-stack-label">&gt; stack</span>
-                    <ul aria-label="Stack technique">
+                    <ul aria-label={t("Stack technique", "Tech stack")}>
                       {project.tools.map((tool, index) => (
                         <li key={tool} style={{ "--i": index }}>{tool}</li>
                       ))}
@@ -122,7 +125,7 @@ function ProjectContent({ project, section }) {
                     target="_blank"
                     rel="noreferrer"
                   >
-                    Voir le code sur GitHub <span aria-hidden="true">↗</span>
+                    {t("Voir le code sur GitHub", "View the code on GitHub")} <span aria-hidden="true">↗</span>
                   </a>
                 )}
               </div>
@@ -172,9 +175,9 @@ function ProjectContent({ project, section }) {
         <section className="project-gallery-section">
           <div className="project-container">
             <div className="project-heading reveal-item">
-              <p className="section-label">LES RÉALISATIONS</p>
+              <p className="section-label">{t("LES RÉALISATIONS", "THE WORK")}</p>
               <h2>
-                En <em>images.</em>
+                {t("En", "In")} <em>{t("images.", "pictures.")}</em>
               </h2>
             </div>
 
@@ -190,7 +193,7 @@ function ProjectContent({ project, section }) {
                       type="button"
                       className="bento-button"
                       onClick={() => setOpenIndex(index)}
-                      aria-label={`Agrandir : ${image.caption}`}
+                      aria-label={`${t("Agrandir :", "Enlarge:")} ${image.caption}`}
                     >
                       <img
                         src={image.src}
@@ -211,11 +214,13 @@ function ProjectContent({ project, section }) {
               <div className="project-soon reveal-item">
                 <span className="project-soon-shape" aria-hidden="true">✺</span>
                 <p className="project-soon-title">
-                  Visuels <em>en préparation.</em>
+                  {t("Visuels", "Visuals")} <em>{t("en préparation.", "in the works.")}</em>
                 </p>
                 <p>
-                  Je sélectionne les plus belles réalisations de ce projet.
-                  Revenez très vite pour les découvrir !
+                  {t(
+                    "Je sélectionne les plus belles réalisations de ce projet. Revenez très vite pour les découvrir !",
+                    "I'm selecting the best work from this project. Come back soon to see it!",
+                  )}
                 </p>
               </div>
             )}
@@ -224,8 +229,8 @@ function ProjectContent({ project, section }) {
 
         {/* PROJET SUIVANT */}
         {next && next.slug !== project.slug && (
-          <Link to={`/${section}/${next.slug}`} className="project-next">
-            <span className="project-next-label">PROJET SUIVANT</span>
+          <Link to={to(`/${section}/${next.slug}`)} className="project-next">
+            <span className="project-next-label">{t("PROJET SUIVANT", "NEXT PROJECT")}</span>
             <span className="project-next-name">
               {next.name} <span aria-hidden="true">→</span>
             </span>
@@ -242,7 +247,7 @@ function ProjectContent({ project, section }) {
           aria-label={images[openIndex].caption}
           onClick={() => setOpenIndex(null)}
         >
-          <button type="button" className="lightbox-close" aria-label="Fermer">
+          <button type="button" className="lightbox-close" aria-label={t("Fermer", "Close")}>
             ✕
           </button>
 
@@ -250,7 +255,7 @@ function ProjectContent({ project, section }) {
             <button
               type="button"
               className="lightbox-arrow lightbox-prev"
-              aria-label="Image précédente"
+              aria-label={t("Image précédente", "Previous image")}
               onClick={(event) => {
                 event.stopPropagation();
                 setOpenIndex((openIndex - 1 + images.length) % images.length);
@@ -271,7 +276,7 @@ function ProjectContent({ project, section }) {
             <button
               type="button"
               className="lightbox-arrow lightbox-next"
-              aria-label="Image suivante"
+              aria-label={t("Image suivante", "Next image")}
               onClick={(event) => {
                 event.stopPropagation();
                 setOpenIndex((openIndex + 1) % images.length);

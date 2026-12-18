@@ -3,9 +3,12 @@
   - section : "experiences", "projets" ou "freelance" (définit l'adresse de la page)
   - images : fichiers rangés dans public/projets/<slug>/, listés dans gallery.json
   - un projet sans images affiche un bloc « visuels à venir »
+  - en : les textes en anglais qui remplacent le français sur /en
+    (les légendes anglaises des images sont dans captions.en.json)
 */
 
 import gallery from "./gallery.json";
+import captionsEn from "./captions.en.json";
 
 /* Les visuels de chaque projet (fichier, dimensions, légende) sont dans gallery.json */
 const img = (slug) => gallery[slug] ?? [];
@@ -67,6 +70,56 @@ const projects = [
         ],
       },
     ],
+    en: {
+      role: "Communications & Events Officer",
+      intro:
+        "At SKALE Antony, I led communications and events aimed at students, with two goals: raising the school's profile and bringing campus life to life by getting students involved. Events organised from start to finish on my own, from flyers to social media videos, a WhatsApp community for the whole year group, and segmented SMS and email campaigns that also supported enrolments.",
+      missions: ["Communications", "Event planning", "Flyer design", "Social media videos", "WhatsApp community", "Ambassador programme", "SMS campaigns", "Email marketing", "Audience segmentation"],
+      stats: [
+        { value: "70%", label: "average attendance rate at events" },
+        { value: "80%", label: "student satisfaction, based on a survey" },
+        { value: "50%", label: "open rate on email campaigns" },
+      ],
+      story: [
+        {
+          label: "01 — THE EVENTS",
+          title: "Events designed",
+          highlight: "end to end, on my own.",
+          text: "I handled the organisation of every event on my own, from the first idea to the big day, and designed every flyer to make students want to come. To have support on the ground, I recruited student ambassadors myself and coordinated their involvement in events. After each event, I sent out a satisfaction survey to measure the impact and fine-tune the next one.",
+          items: [
+            "“SKALE WAR” integration day at a laser tag arena",
+            "Werewolf game night for Halloween",
+            "Erasmus Days",
+            "A flyer designed for every event",
+            "Recruiting and coordinating student ambassadors",
+            "Satisfaction survey sent after every event",
+          ],
+        },
+        {
+          label: "02 — THE COMMUNICATION",
+          title: "Bring them in,",
+          highlight: "then relive it.",
+          text: "To make sure every message reached everyone, I created a WhatsApp community bringing together the whole year group, with dedicated subgroups for ambassadors. Before each event, I rallied the students; afterwards, I told its story on video on social media.",
+          items: [
+            "WhatsApp community for the whole year group",
+            "Dedicated subgroups for ambassadors",
+            "Social media videos for every event",
+          ],
+        },
+        {
+          label: "03 — THE CAMPAIGNS",
+          title: "The right message,",
+          highlight: "to the right audience.",
+          text: "Beyond events, I ran SMS and email campaigns to support enrolments at the school. For every send, I segmented the audience to deliver a message tailored to each target group.",
+          items: [
+            "“There are still places left in our programmes” follow-ups to drive calls",
+            "Invitations to sign up for open days",
+            "Audience segmentation for every send",
+            "50% open rate on email",
+          ],
+        },
+      ],
+    },
     images: img("skale"),
   },
   {
@@ -93,6 +146,13 @@ const projects = [
       "Docker",
     ],
     repo: "https://github.com/Domitch/souk-sonore-festival",
+    en: {
+      subtitle: "Three cultures, one journey.",
+      role: "Full-stack web project · design & development",
+      intro:
+        "The website for a music festival, from visual identity all the way to code. I designed the brand guidelines, mocked up every page in Figma and modelled the database (conceptual, logical and physical data models). Then came full-stack development: a React and TypeScript front end, a Node.js / Express REST API and an admin area to manage the artists.",
+      missions: ["Brand guidelines", "Figma mockups", "Flyer", "Database", "REST API", "Admin area"],
+    },
     images: img("souk-sonore"),
   },
   {
@@ -121,6 +181,13 @@ const projects = [
       "Docker",
     ],
     repo: "https://github.com/bibidevv/Shadee",
+    en: {
+      subtitle: "Your personal makeup assistant.",
+      role: "Personal project · full-stack web, from design to development",
+      intro:
+        "My personal project: a full-stack web app that helps everyone find the right makeup for their skin tone, skin type and undertone. I handled everything: moodboard, brand guidelines, responsive mockups, database modelling (conceptual, logical and physical data models), then development of the React front end and a Node.js / Express REST API, with secure sign-up and login and an admin dashboard to manage the catalogue.",
+      missions: ["Moodboard", "Brand guidelines", "Desktop & mobile mockups", "Database", "REST API", "Admin dashboard"],
+    },
     images: img("shadee"),
   },
   {
@@ -138,6 +205,17 @@ const projects = [
       { value: "4 p.", label: "au lieu de 19 pour la nouvelle plaquette" },
       { value: "60 %", label: "de taux d'ouverture moyen de la newsletter" },
     ],
+    en: {
+      subtitle: "Elite athlete entrepreneurs",
+      role: "Head of Communications",
+      intro:
+        "In charge of the programme's communications: I reworked its key materials to make them clearer, shorter and more impactful.",
+      missions: ["Brochure", "Website", "Newsletter"],
+      stats: [
+        { value: "4 p.", label: "instead of 19 for the new brochure" },
+        { value: "60%", label: "average newsletter open rate" },
+      ],
+    },
     images: img("team-reussite"),
   },
   {
@@ -155,6 +233,17 @@ const projects = [
       { value: "46,9 %", label: "de taux d'ouverture moyen de la newsletter" },
       { value: "+15 %", label: "d'abonné·es sur LinkedIn" },
     ],
+    en: {
+      subtitle: "Mentoring for growth",
+      role: "Communications, Marketing & Events Officer",
+      intro:
+        "A 360° role: visual identity, events, newsletter, LinkedIn and website. The goal: a consistent image and a more engaged community.",
+      missions: ["Brand guidelines", "Events", "Newsletter", "LinkedIn", "Website"],
+      stats: [
+        { value: "46.9%", label: "average newsletter open rate" },
+        { value: "+15%", label: "LinkedIn followers" },
+      ],
+    },
     images: img("ime"),
   },
   {
@@ -169,6 +258,14 @@ const projects = [
       "Entre contenus sociaux et supports pour les clients : j'ai fait grandir la présence de la marque sur Instagram et conçu des visuels sur-mesure pour ses annonceurs.",
     missions: ["Instagram", "Bannières clients", "Infographies clients", "Fiches de poste"],
     stats: [{ value: "+200", label: "abonné·es sur Instagram" }],
+    en: {
+      subtitle: "Job ads for healthcare professionals",
+      role: "Communications & E-business Development Officer",
+      intro:
+        "Between social content and client materials: I grew the brand's presence on Instagram and designed custom visuals for its advertisers.",
+      missions: ["Instagram", "Client banners", "Client infographics", "Job descriptions"],
+      stats: [{ value: "+200", label: "Instagram followers" }],
+    },
     images: img("annonces-medicales"),
   },
   {
@@ -181,6 +278,13 @@ const projects = [
     intro:
       "Ma première expérience en communication : création et rédaction de posts Instagram pour faire vivre la ligne éditoriale du compte.",
     missions: ["Community management", "Rédaction", "Instagram"],
+    en: {
+      period: "Jul. — Dec. 2021",
+      role: "Assistant Community Management & Copywriting Manager",
+      intro:
+        "My first experience in communications: creating and writing Instagram posts to bring the account's editorial line to life.",
+      missions: ["Community management", "Copywriting", "Instagram"],
+    },
     images: img("la-black-en-rose"),
   },
 
@@ -245,6 +349,62 @@ const projects = [
         ],
       },
     ],
+    en: {
+      subtitle: "Senegalese food, from family kitchen to viral buzz",
+      role: "Visual identity, social media & content strategy",
+      intro:
+        "Douceurs Teranga started as the story of a family deeply attached to its Senegalese roots, who wanted to start selling home-cooked dishes. I took the project in hand and built it from the ground up: a strong, modern visual identity, setting up and running the Instagram and TikTok accounts, then campaigns that made the brand take off.",
+      missions: [
+        "Visual identity",
+        "Brand refresh",
+        "Instagram & TikTok account setup",
+        "Community management",
+        "Giveaways",
+        "Ramadan campaign",
+        "Menus & flyers",
+        "Trend watching",
+      ],
+      stats: [
+        { value: "+80K", label: "combined likes across two platforms" },
+        { value: "+600K", label: "combined views across two platforms" },
+      ],
+      story: [
+        {
+          label: "01 — THE LAUNCH",
+          title: "A brand",
+          highlight: "built from scratch.",
+          text: "It all started with a family's wish to share Senegalese cuisine. I imagined the brand's visual universe, set up its Instagram and TikTok accounts and ran them day to day. Then, to modernise everything, I reworked the brand guidelines: fewer fonts, lighter and more readable visuals.",
+          items: [
+            "A strong, modern visual identity",
+            "Setting up and managing the Instagram and TikTok accounts",
+            "New brand guidelines, lighter and more readable",
+            "Menus and flash sale flyers",
+          ],
+        },
+        {
+          label: "02 — THE GROWTH",
+          title: "Little by little,",
+          highlight: "it took off.",
+          text: "To bring the community together, I launched giveaways and a promotional campaign during Ramadan. The success on social media even opened the door to catering orders for events.",
+          items: [
+            "Giveaways to win meals",
+            "Ramadan campaign: meal deals all month long",
+            "Catering orders for events",
+          ],
+        },
+        {
+          label: "03 — THE VIRAL CAROUSEL",
+          title: "Catching the trend",
+          highlight: "at the right moment.",
+          text: "The post I'm proudest of: a TikTok carousel posted by jumping straight onto the “Dangerously in Love” trend. A drink, a dish, a sweet treat: each slide echoes the lyrics, and the post went viral.",
+          items: [
+            "TikTok trend watching",
+            "Jumping on the trend instantly",
+            "A post that went viral",
+          ],
+        },
+      ],
+    },
     images: img("douceurs-teranga"),
   },
   {
@@ -306,6 +466,62 @@ const projects = [
         ],
       },
     ],
+    en: {
+      subtitle: "Organic, halal baby food",
+      period: "Since August 2026",
+      role: "Communication strategy, acquisition & content creation",
+      intro:
+        "Madoudinette is the first French brand of organic, AVS-certified halal baby food, from 6 months. Recipes inspired by African and world flavours, created by a mother of five turned entrepreneur. My role: building its communication strategy, running its acquisition campaigns and creating the content that grows the brand's awareness.",
+      missions: [
+        "Communication strategy",
+        "Acquisition campaigns",
+        "Editorial calendar",
+        "Shot lists",
+        "Scripts",
+        "Filming",
+        "Editing",
+        "Content ideas",
+        "LinkedIn",
+      ],
+      stats: [
+        { value: "€15K", label: "raised through crowdfunding, against a €10K goal" },
+        { value: "710", label: "backers of the campaign" },
+        { value: "+20K", label: "combined likes on the campaign's 20 videos" },
+        { value: "50K", label: "combined views during the campaign" },
+        { value: "30%", label: "engagement rate (comments and shares)" },
+        { value: "+5K", label: "followers gained since August" },
+      ],
+      story: [
+        {
+          label: "01 — THE CAMPAIGN",
+          title: "An acquisition campaign",
+          highlight: "that beat its goal.",
+          text: "For its crowdfunding campaign on Ulule, I built the strategy and took charge of all the content: 20 videos designed to attract new backers, tell the brand's story and make people want to take action. The result: 710 backers and €15K raised, 150% of the goal.",
+          items: [
+            "Acquisition campaign strategy",
+            "Editorial calendar",
+            "Shot lists",
+            "Scriptwriting",
+            "Filming",
+            "Editing",
+          ],
+        },
+        {
+          label: "02 — SINCE THEN",
+          title: "Growing the brand,",
+          highlight: "one video at a time.",
+          text: "Since then, I've been leading the communication strategy for its social media and creating its content. I suggest the themes, formats and campaigns, with one clear goal: making Madoudinette known and reaching new families.",
+          items: [
+            "Communication strategy and editorial line",
+            "World recipes adapted for babies",
+            "Themed videos on foods babies can eat",
+            "Behind the scenes of the brand and the entrepreneurial journey",
+            "Event vlogs",
+            "LinkedIn posts",
+          ],
+        },
+      ],
+    },
     images: img("madoudinette"),
   },
   {
@@ -319,6 +535,14 @@ const projects = [
     intro:
       "Toute la papeterie d'un mariage, pensée comme un univers : affiches, menus, étiquettes et animations pour faire vivre la fête du cocktail au dessert.",
     missions: ["Affiches", "Menus", "Étiquettes", "Animations"],
+    en: {
+      name: "Wedding · Stationery",
+      subtitle: "Wax prints, elegance and conviviality",
+      role: "Art direction & event stationery",
+      intro:
+        "All the stationery for a wedding, designed as a single universe: posters, menus, labels and activities to keep the party going from cocktails to dessert.",
+      missions: ["Posters", "Menus", "Labels", "Activities"],
+    },
     images: img("mariage"),
   },
   {
@@ -328,19 +552,38 @@ const projects = [
     role: "Prochainement",
     color: "pink",
     upcoming: true,
+    en: {
+      role: "Coming soon",
+    },
     images: [],
   },
 ];
 
-export const getProject = (section, slug) =>
-  projects.find(
-    (project) => project.section === section && project.slug === slug && !project.upcoming,
+/* Le projet dans la langue demandée */
+const localize = (project, lang) => {
+  if (lang !== "en") return project;
+  const { en = {}, ...base } = project;
+  return {
+    ...base,
+    ...en,
+    images: base.images.map((image) => ({
+      ...image,
+      caption: captionsEn[image.src] ?? image.caption,
+    })),
+  };
+};
+
+export const getProject = (section, slug, lang = "fr") => {
+  const project = projects.find(
+    (item) => item.section === section && item.slug === slug && !item.upcoming,
   );
+  return project && localize(project, lang);
+};
 
 /* Projets d'une section (les projets « prochainement » n'ont pas encore de page) */
-export const getProjectsBySection = (section, { withUpcoming = false } = {}) =>
-  projects.filter(
-    (project) => project.section === section && (withUpcoming || !project.upcoming),
-  );
+export const getProjectsBySection = (section, { withUpcoming = false, lang = "fr" } = {}) =>
+  projects
+    .filter((project) => project.section === section && (withUpcoming || !project.upcoming))
+    .map((project) => localize(project, lang));
 
 export default projects;
