@@ -1,6 +1,5 @@
 
 import Navbar from "../components/navbar";
-import CustomCursor from "../components/customCursor";
 import Services from "../components/Services";
 import ProjectCards from "../components/ProjectCards";
 import Footer from "../components/Footer";
@@ -30,7 +29,6 @@ function Freelance() {
 
   return (
     <div className="app-container">
-      <CustomCursor />
       <Navbar />
 
       <main ref={mainRef}>

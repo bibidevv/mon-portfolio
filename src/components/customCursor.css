@@ -1,26 +1,33 @@
+/* ==============================
+   CURSEUR PERSONNALISÉ
+   Visible sur tous les fonds grâce au mode « différence »
+============================== */
 
 .custom-cursor {
   position: fixed;
   top: 0;
   left: 0;
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: var(--color-pink);
-  border: 2px solid var(--color-text);
-  pointer-events: none;
   z-index: 99999;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  mix-blend-mode: difference;
+  pointer-events: none;
   transform: translate(-50%, -50%);
   transition:
-    width 0.25s ease,
-    height 0.25s ease,
-    background 0.25s ease;
+    width 0.25s cubic-bezier(.2,.8,.2,1),
+    height 0.25s cubic-bezier(.2,.8,.2,1),
+    opacity 0.2s ease;
 }
 
 .custom-cursor.hovering {
-  width: 35px;
-  height: 35px;
-  background: rgba(255, 210, 63, 0.6);
+  width: 52px;
+  height: 52px;
+}
+
+.custom-cursor.hidden {
+  opacity: 0;
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -31,7 +38,7 @@
   }
 }
 
-@media (hover: none) {
+@media (hover: none), (pointer: coarse) {
   .custom-cursor {
     display: none;
   }
